@@ -129,6 +129,8 @@
   }
 
   function initCopyButtons() {
+    var copiedLabel = document.body.getAttribute("data-copied") || "Copied";
+    var fallbackLabel = document.body.getAttribute("data-copy-fallback") || "Select & copy";
     var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-copy-target]"));
     buttons.forEach(function (btn) {
       var originalLabel = btn.textContent;
@@ -142,14 +144,14 @@
 
         copyText(text)
           .then(function () {
-            btn.textContent = "Copied";
+            btn.textContent = copiedLabel;
             if (timer) window.clearTimeout(timer);
             timer = window.setTimeout(function () {
               btn.textContent = originalLabel;
             }, 1600);
           })
           .catch(function () {
-            btn.textContent = "Select & copy";
+            btn.textContent = fallbackLabel;
             if (timer) window.clearTimeout(timer);
             timer = window.setTimeout(function () {
               btn.textContent = originalLabel;
@@ -159,7 +161,18 @@
     });
   }
 
+  function initLangSwitcher() {
+    var select = document.getElementById("lang-select");
+    if (!select) return;
+    select.addEventListener("change", function () {
+      if (select.value) {
+        window.location.href = select.value;
+      }
+    });
+  }
+
   initExampleDrawer();
   document.querySelectorAll("[data-tabs]").forEach(initTabs);
   initCopyButtons();
+  initLangSwitcher();
 })();

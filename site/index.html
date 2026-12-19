@@ -6,8 +6,19 @@
   <title>Looks Right — Find clothes you’ll actually wear</title>
   <meta name="description" content="A free AI skill for sizing, fabrics, outfits and true delivery costs — inside Gemini, Claude or ChatGPT." />
   <link rel="canonical" href="https://looks-right.github.io/" />
+  <link rel="alternate" hreflang="de" href="https://looks-right.github.io/de/" />
+  <link rel="alternate" hreflang="en" href="https://looks-right.github.io/" />
+  <link rel="alternate" hreflang="es" href="https://looks-right.github.io/es/" />
+  <link rel="alternate" hreflang="fr" href="https://looks-right.github.io/fr/" />
+  <link rel="alternate" hreflang="it" href="https://looks-right.github.io/it/" />
+  <link rel="alternate" hreflang="pl" href="https://looks-right.github.io/pl/" />
+  <link rel="alternate" hreflang="sr" href="https://looks-right.github.io/sr/" />
+  <link rel="alternate" hreflang="ru" href="https://looks-right.github.io/ru/" />
+  <link rel="alternate" hreflang="uk" href="https://looks-right.github.io/uk/" />
+  <link rel="alternate" hreflang="x-default" href="https://looks-right.github.io/" />
 
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="Looks Right" />
   <meta property="og:title" content="Looks Right — Find clothes you’ll actually wear" />
   <meta property="og:description" content="A free sizing, fabric and wardrobe skill for Gemini, Claude and ChatGPT." />
@@ -26,9 +37,9 @@
   <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png" />
   <meta name="theme-color" content="#FFFFFF" />
 
-  <link rel="stylesheet" href="styles.css?v=7" />
+  <link rel="stylesheet" href="styles.css?v=9" />
 </head>
-<body>
+<body data-copied="Copied" data-copy-fallback="Select &amp; copy">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
@@ -40,7 +51,21 @@
       <nav class="nav" aria-label="Primary">
         <a href="#examples">Examples</a>
         <a href="#install">Install</a>
-        <a href="https://github.com/almightypumpkin/looks-right">GitHub</a>
+        <a class="nav-github" href="https://github.com/almightypumpkin/looks-right">GitHub</a>
+        <span class="lang-wrap">
+          <span class="lang-current" aria-hidden="true">EN</span>
+          <select class="lang-select" id="lang-select" aria-label="Language">
+            <option value="de/">Deutsch</option>
+            <option value="./" selected>English</option>
+            <option value="es/">Español</option>
+            <option value="fr/">Français</option>
+            <option value="it/">Italiano</option>
+            <option value="pl/">Polski</option>
+            <option value="sr/">Srpski</option>
+            <option value="ru/">Русский</option>
+            <option value="uk/">Українська</option>
+          </select>
+        </span>
       </nav>
     </div>
   </header>
@@ -80,7 +105,6 @@
             </span>
             <span class="tile-desc">Compare flat measurements, not guesses.</span>
           </button>
-
           <button class="tile-btn" type="button" data-row="1" data-drawer-target="panel-fabric" aria-controls="panel-fabric" aria-expanded="false">
             <span class="tile-media">
               <img src="assets/photos/tile-fabric.jpg" width="720" height="900" alt="Stack of folded wool and ribbed cashmere sweaters in neutral tones" loading="lazy" />
@@ -91,7 +115,6 @@
             </span>
             <span class="tile-desc">Check blends, weave and wear before paying.</span>
           </button>
-
           <button class="tile-btn" type="button" data-row="2" data-drawer-target="panel-wardrobe" aria-controls="panel-wardrobe" aria-expanded="false">
             <span class="tile-media">
               <img src="assets/photos/tile-wardrobe.jpg" width="720" height="900" alt="Capsule selection of grey, cream, denim, navy and linen garments hanging against a pale wall" loading="lazy" />
@@ -102,7 +125,6 @@
             </span>
             <span class="tile-desc">Build outfits from photos of what you own.</span>
           </button>
-
           <button class="tile-btn" type="button" data-row="2" data-drawer-target="panel-cost" aria-controls="panel-cost" aria-expanded="false">
             <span class="tile-media">
               <img src="assets/photos/tile-shoes.jpg" width="720" height="900" alt="Pair of cognac brown leather penny loafers resting on a matte black wooden stool" loading="lazy" />
@@ -131,7 +153,6 @@
                 </div>
               </div>
             </div>
-
             <div class="drawer-panel" id="panel-fabric" hidden>
               <div class="drawer-grid">
                 <div>
@@ -148,7 +169,6 @@
                 </div>
               </div>
             </div>
-
             <div class="drawer-panel" id="panel-wardrobe" hidden>
               <div class="drawer-grid">
                 <div>
@@ -165,12 +185,11 @@
                 </div>
               </div>
             </div>
-
             <div class="drawer-panel" id="panel-cost" hidden>
               <div class="drawer-grid">
                 <div>
                   <p class="drawer-label">Local &amp; total cost · You ask</p>
-                  <p class="drawer-ask">These brown leather loafers are €220 at a shop in town, €165 from a UK site with “€15 DHL Express”, or €158 on a German site via parcel forwarder (shipping outside the EU, €50 tax-free limit). Which route is actually cheapest — and can I try EU 41 today?</p>
+                  <p class="drawer-ask">These leather loafers (EU 41) are €220 at a shop in town, €160 + “€15 express” on an overseas site (different customs zone, taxes unpaid), or €185 at a regional online store with an €18 paid return. Which route is actually cheapest if I haven’t tried this last?</p>
                   <a class="link-quiet" href="#install">Try with your own items</a>
                 </div>
                 <div>
@@ -178,7 +197,7 @@
                     <p class="drawer-label">Looks Right</p>
                     <button class="btn-close" type="button" data-drawer-close>Close ×</button>
                   </div>
-                  <p class="drawer-reply"><strong>Skip the UK express option — it’s a hidden cost trap.</strong> That store ships taxes unpaid (DAP): add ~32% import duty + VAT plus a €30–45 courier brokerage fee, and €165 climbs past <strong>€260</strong>. The German forwarder lands near <strong>€210</strong>, but cross-border shoe returns rarely make sense. <strong>Call the local shop first</strong> (their site shows online warehouse stock, not shelf stock) — €220 with a live try-on beats both.</p>
+                  <p class="drawer-reply"><strong>Skip the €160 overseas option — it’s the costliest trap.</strong> Taxes aren’t included at checkout: duty, VAT and courier brokerage (€20–40) push it to <strong>€230–255</strong>, and returning shoes abroad starts at €35+. The €185 regional shop only wins if you already know your fit (otherwise you pay €18 to try them on). <strong>Call the local shop first</strong> — websites often show warehouse stock, not shelf stock; €220 with a live try-on is the safest buy.</p>
                 </div>
               </div>
             </div>
@@ -217,7 +236,7 @@
         </div>
 
         <div data-tabs="install">
-          <div class="tablist" role="tablist" aria-label="Choose your AI app">
+          <div class="tablist" role="tablist" aria-label="AI app">
             <button class="tab-btn" type="button" role="tab" id="tab-gemini" aria-controls="panel-gemini" aria-selected="true">Gemini</button>
             <button class="tab-btn" type="button" role="tab" id="tab-claude" aria-controls="panel-claude" aria-selected="false" tabindex="-1">Claude</button>
             <button class="tab-btn" type="button" role="tab" id="tab-chatgpt" aria-controls="panel-chatgpt" aria-selected="false" tabindex="-1">ChatGPT</button>
@@ -308,6 +327,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=7" defer></script>
+  <script src="app.js?v=9" defer></script>
 </body>
 </html>
