@@ -539,6 +539,26 @@ summary:focus-visible {
   max-width: 30ch;
 }
 
+.starter-note {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line-soft);
+  max-width: 30ch;
+}
+
+.install-intro .starter-note .drawer-label {
+  margin: 0 0 8px;
+  font-size: 11px;
+  color: var(--subtle);
+}
+
+.install-intro .starter-note .starter-text {
+  margin: 0 0 10px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
 .tablist {
   display: flex;
   flex-wrap: wrap;
