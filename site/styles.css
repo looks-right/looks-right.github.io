@@ -369,6 +369,8 @@ summary:focus-visible {
 
 .tile-title {
   display: block;
+  min-width: 0;
+  overflow-wrap: break-word;
   font-size: 11px;
   font-weight: 500;
   letter-spacing: 0.06em;
@@ -402,6 +404,7 @@ summary:focus-visible {
 
 .tile-desc {
   display: block;
+  overflow-wrap: break-word;
   font-size: 13px;
   line-height: 1.45;
   color: var(--muted);
@@ -447,6 +450,7 @@ summary:focus-visible {
   font-size: 15.5px;
   line-height: 1.55;
   color: var(--ink);
+  overflow-wrap: break-word;
 }
 
 .drawer-reply-head {
@@ -461,6 +465,7 @@ summary:focus-visible {
   font-size: 15px;
   line-height: 1.6;
   color: var(--muted);
+  overflow-wrap: break-word;
 }
 
 .drawer-reply strong {
@@ -578,6 +583,10 @@ summary:focus-visible {
   align-items: start;
 }
 
+.install-grid > * {
+  min-width: 0;
+}
+
 .install-intro .editorial-heading {
   margin-bottom: 12px;
 }
@@ -668,6 +677,7 @@ summary:focus-visible {
   font-size: 14.5px;
   line-height: 1.55;
   color: var(--ink);
+  overflow-wrap: break-word;
 }
 
 .install-steps li::before {
@@ -708,6 +718,7 @@ summary:focus-visible {
   margin: 12px 0 0;
   line-height: 1.6;
   max-width: 62ch;
+  overflow-wrap: break-word;
 }
 
 .more-details a {
@@ -721,6 +732,7 @@ summary:focus-visible {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
+  min-width: 0;
   background-color: var(--tile);
   padding: 13px 16px;
   margin-bottom: 12px;
@@ -728,6 +740,8 @@ summary:focus-visible {
 
 .cmd-row pre {
   margin: 0;
+  max-width: 100%;
+  min-width: 0;
   font-family: var(--mono);
   font-size: 12.5px;
   line-height: 1.5;
@@ -793,6 +807,7 @@ summary:focus-visible {
   line-height: 1.6;
   color: var(--subtle);
   max-width: 82ch;
+  overflow-wrap: break-word;
 }
 
 /* ---------- Responsive ---------- */
@@ -808,11 +823,15 @@ summary:focus-visible {
   }
 
   .install-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 32px;
   }
 
   .install-intro p {
+    max-width: none;
+  }
+
+  .starter-note {
     max-width: none;
   }
 
@@ -924,15 +943,29 @@ summary:focus-visible {
 
 @media (max-width: 520px) {
   .header-inner {
-    gap: 12px;
+    gap: 10px;
+  }
+
+  .brand {
+    gap: 9px;
+    font-size: 13.5px;
+  }
+
+  .brand-mark {
+    width: 30px;
+    height: 30px;
   }
 
   .nav {
-    gap: 14px;
-    font-size: 12.5px;
+    gap: 12px;
+    font-size: 12px;
   }
 
   .nav a.nav-github {
     display: none;
+  }
+
+  .tablist {
+    gap: 20px;
   }
 }

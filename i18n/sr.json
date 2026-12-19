@@ -8,9 +8,9 @@
   "readme_url": "https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/README.sr.md",
   "install_url": "https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.sr.md",
   "meta_title": "Looks Right — Pronađi odeću koju ćeš zaista nositi",
-  "meta_desc": "Besplatni AI skill za veličine, materijale, kombinacije iz garderobera i stvarnu cenu sa dostavom — u Gemini, Claude ili ChatGPT.",
+  "meta_desc": "Besplatan AI skill za pravi broj, procenu kvaliteta materijala, kombinacije iz tvog garderobera i stvarnu cenu sa dostavom — u Gemini, Claude ili ChatGPT.",
   "og_headline": "Pronađi odeću koju ćeš zaista nositi.",
-  "og_sub": "Besplatan skill za veličine, materijale i garderober u Gemini, Claude i ChatGPT.",
+  "og_sub": "Pravi broj, kvalitet materijala, kombinacije i stvarna cena sa dostavom — u Gemini, Claude i ChatGPT.",
   "og_meta": "BESPLATNO · PRIVATNO · APACHE-2.0",
   "skip": "Preskoči na sadržaj",
   "nav_examples": "Primeri",
@@ -18,7 +18,7 @@
   "nav_github": "GitHub",
   "lang_label": "Jezik",
   "hero_h1": "Pronađi odeću koju ćeš zaista nositi.",
-  "hero_lead": "Besplatan AI skill za veličine, materijale, kombinacije i ukupnu cenu sa dostavom — u Gemini, Claude ili ChatGPT.",
+  "hero_lead": "Besplatan AI skill za pravi broj, procenu kvaliteta materijala, kombinacije i stvarnu cenu sa dostavom — u Gemini, Claude ili ChatGPT.",
   "hero_cta": "Dodaj u svoj čet",
   "hero_secondary": "Primeri",
   "hero_alt": "Minimalistička trikotaža i osnovni komadi neutralnih tonova na drvenim vešalicama",
@@ -34,8 +34,8 @@
       "row": "1",
       "img": "tile-fit.jpg",
       "alt": "Uredno složene indigo farmerke u studijskom svetlu",
-      "title": "Provera kroja",
-      "desc": "Upoređuje ravne mere, umesto nagađanja.",
+      "title": "Veličina i kroj",
+      "desc": "Upoređuje mere stvari koje ti dobro stoje, umesto nagađanja.",
       "ask": "Omiljene farmerke niskog struka mere 40 cm ravno u struku (prednja dubina 23 cm). Naručujem vunene pantalone visokog struka (31 cm) onlajn — da li da uzmem istih 40 cm u tabeli?",
       "reply_html": "<strong>Ne — traži 37–38 cm.</strong> Dubina od 31 cm sedi oko 8 cm više, bliže užem prirodnom struku. Ako uzmeš meru niskog pojasa, pantalone visokog struka skoro sigurno će zevati pozadi. Prvo uklopi širinu kukova, a prepravku struka planiraj samo ako je razlika do 3 cm."
     },
@@ -45,9 +45,9 @@
       "img": "tile-fabric.jpg",
       "alt": "Složeni vuneni džemperi i rebrasta trikotaža u neutralnim nijansama",
       "title": "Materijal i cena",
-      "desc": "Proverava sastav, tkanje i trajnost pre plaćanja.",
-      "ask": "Dva zimska džempera na sniženju: jedan kaže „100% kašmir“ za €110 (lagan, mekan kao oblak), drugi je 100% extra-fine merino za €135 (teži, gušće pletenje u 2 niti). Zar kašmir za €110 nije bolja kupovina?",
-      "reply_html": "<strong>Obično je obrnuto — uzmi merino za €135.</strong> „100% kašmir“ ispod €120 skoro uvek koristi kratka ili reciklirana vlakna u labavom jednonitnom pletenju: iščetkan je da deluje mekano na ofingeru, a posle par nedelja se ućeba i razvuče na laktovima. Gust 2-ply merino omekša posle dva pranja i traje godinama. Brzi test u radnji: ako se ranfla sporo vraća, džemper će se razvući."
+      "desc": "Proverava sastav, kvalitet i trajnost pre kupovine.",
+      "ask": "Dva zimska džempera na sniženju: jedan kaže „100% kašmir“ za 110 € (lagan, mekan kao oblak), drugi je 100% extra-fine merino za 135 € (teži, gušće pletenje u 2 niti). Zar kašmir za 110 € nije bolja kupovina?",
+      "reply_html": "<strong>Obično je obrnuto — uzmi merino za 135 €.</strong> „100% kašmir“ ispod 120 € skoro uvek koristi kratka ili reciklirana vlakna u labavom jednonitnom pletenju: iščetkan je da deluje mekano na ofingeru, a posle par nedelja se ućeba i razvuče na laktovima. Gust dvonitni merino omekša posle dva pranja i traje godinama. Brzi test u radnji: povuci ranflu — ako se sporo vraća na mesto, džemper će se brzo razvući."
     },
     {
       "id": "wardrobe",
@@ -56,32 +56,32 @@
       "alt": "Odabrana kapsula sivih, belih, teksas, teget i lanenih komada na vešalici",
       "title": "Tvoj garderober",
       "desc": "Pravi kombinacije od fotografija stvari koje već imaš.",
-      "ask": "[Priloženo 12 fotki garderobera + skrinšot bordo kožne torbe] Imam osećaj da nemam šta da obučem za večeru a da ne delujem previše ukočeno. Složi 3 moderne kombinacije od onoga što već imam i reci da li mi ova torba stvarno treba.",
-      "reply_html": "<strong>Ne kupuj novi sako — već imaš tri odlične kombinacije.</strong> 1) Opuštene grafitne vunene pantalone, tanka rolka boje slonovače (blago uvučena), crne mokasine. 2) Tamne ravne farmerke, bela poplin košulja (rukavi jednom podvrnuti), kaput boje kamile preko ramena. 3) Grafitne pantalone, tamno-braon džemper i bordo torba kao jedini topli akcenat. <strong>Želiš li da generišem realističan vizuelni pregled treće kombinacije sa tvojim stvarima i tom torbom pre kupovine?</strong>"
+      "ask": "[Priloženo 12 fotografija stvari iz mog garderobera + fotografija bordo kožne torbe iz radnje] Imam osećaj da nemam šta da obučem za večeru u restoranu a da ne delujem previše formalno. Složi 3 moderne kombinacije od mojih stvari i reci mi da li mi ova torba stvarno treba.",
+      "reply_html": "<strong>Već imaš tri odlične kombinacije u garderoberu — i ova bordo torba se sjajno uklapa.</strong> 1) Opuštene grafitne vunene pantalone, tanka rolka boje slonovače blago uvučena u struk, crne mokasine. 2) Tamne ravne farmerke, bela poplin košulja sa jednom podvrnutim rukavima, bež vuneni kaput preko ramena. 3) Grafitne pantalone, tamnobraon džemper i bordo torba kao jedini topli akcenat. <strong>Reci mi koju kombinaciju želiš da vidiš — mogu da napravim realističan prikaz sa tvojim stvarima i tom torbom (ili da uporedim dve kombinacije jednu pored druge) pre kupovine.</strong>"
     },
     {
       "id": "cost",
       "row": "2",
       "img": "tile-shoes.jpg",
       "alt": "Par braon kožnih mokasina na crnoj drvenoj stolici",
-      "title": "Lokalno i ukupna cena",
+      "title": "Cena i proba",
       "desc": "Stanje u radnji, dostava, carina i povrat.",
-      "ask": "Ove kožne mokasine (EU 41) koštaju €220 u lokalnoj radnji, €160 + „€15 ekspres“ na sajtu iz inostranstva (druga carinska zona, bez uračunatih taksi) ili €185 u regionalnom onlajn šopu gde povrat košta €18. Šta je stvarno najjeftinije ako još nisam probao ovaj kalup?",
-      "reply_html": "<strong>Preskoči opciju od €160 iz inostranstva — to je najskuplja zamka.</strong> Takse nisu uključene na kasi: carina, PDV i špediterska provizija kurira (€20–40) podižu račun na <strong>€230–255</strong>, a povrat obuće van zemlje kreće od €35+. Regionalni šop za €185 ima smisla samo ako već znaš svoj broj u tom kalupu (inače plaćaš €18 samo za probu). <strong>Prvo pozovi lokalnu radnju</strong> — sajt često prikazuje onlajn magacin, ne policu; €220 uz probu uživo je najsigurniji izbor."
+      "ask": "Ove kožne mokasine (EU 41) koštaju 220 € u gradskoj radnji, 160 € + „15 € ekspres“ na sajtu iz inostranstva (druga carinska zona, bez uračunatih dažbina) ili 185 € u domaćoj onlajn radnji gde povrat košta 18 €. Šta je stvarno najjeftinije ako ih još nisam probao?",
+      "reply_html": "<strong>Preskoči ponudu od 160 € iz inostranstva — to je zamka koja na kraju ispadne najskuplja.</strong> Dažbine nisu uračunate u cenu: carina, PDV i špediterska usluga kurirske službe (20–40 €) podižu ukupan račun na <strong>230–255 €</strong>, a povrat obuće u inostranstvo košta 35 €+. Domaća onlajn radnja za 185 € ima smisla samo ako već sigurno znaš svoj broj (inače plaćaš 18 € samo za probu). <strong>Prvo pozovi radnju u gradu</strong> — sajt često prikazuje stanje u centralnom magacinu, a ne u samoj prodavnici; 220 € uz probu je ovde najsigurniji izbor."
     }
   ],
-  "spread_alt": "Vuneni kaput boje kamile sa pojasom preko crnog džempera ispred kamenog zida",
+  "spread_alt": "Bež vuneni kaput sa pojasom preko crnog džempera ispred kamenog zida",
   "spread_heading": "iskreni odgovori",
-  "spread_text": "Običan AI čet hvali većinu linkova, nagađa „verovatno M“ i gleda samo cenu na etiketi. Looks Right poredi sa stvarima koje već voliš, čita sastav i računa dostavu, takse i stvarni trošak povrata pre plaćanja.",
+  "spread_text": "Običan AI čet hvali većinu linkova, nagađa „verovatno M“ i zanemaruje skrivene troškove. Looks Right polazi od mera stvari koje već voliš, čita sastav materijala i odmah računa dostavu, carinu i trošak povrata.",
   "statements": [
     { "strong": "Besplatno, bez naloga", "rest": "— radi u Gemini, Claude ili ChatGPT." },
     { "strong": "Privatno", "rest": "— tvoje slike i mere ostaju u tvom četu." },
-    { "strong": "Otvoren kod", "rest": "— bez reklama i provizija." }
+    { "strong": "Otvoren izvorni kod", "rest": "— bez reklama i partnerskih linkova." }
   ],
   "install_heading": "dodaj za dva minuta",
   "install_lead": "Radi na svakom jeziku. Preuzimanja uvek prate najnoviju stabilnu verziju.",
   "starter_label": "Prva poruka za početak",
-  "starter_text": "Pomozi mi da korak po korak izmerim svoje omiljene farmerke.",
+  "starter_text": "Odakle da počnemo? Pokaži mi u čemu sve možeš da mi pomogneš.",
   "copy": "Kopiraj",
   "copied": "Kopirano",
   "copy_fallback": "Izaberi i kopiraj",
@@ -92,7 +92,7 @@
     "Otvori <strong>gemini.google.com → Meni → Customize → Skills → Create → Upload</strong> (ako već postoji starija kopija, prvo je obriši i osveži stranicu).",
     "U novom četu ukucaj <strong>@</strong> i izaberi <strong>looks-right</strong>."
   ],
-  "gemini_note": "Deliš sa nekim? Pošalji link na ovu stranicu — dugme Share u Gemini trenutno kvari pristup fajlovima skilla.",
+  "gemini_note": "Želiš da podeliš ovaj skill? Pošalji link ka ovoj stranici — Gemini dugme za deljenje trenutno izostavlja prateće fajlove skilla.",
   "gemini_more_summary": "Gems i Google Drive +",
   "gemini_more_html": "Za Gem raspakuj ZIP, nalepi tekst iz SKILL.md u instrukcije i dodaj fajlove 01–09 kao znanje. Za čitanje lične tabele mera sa Drive-a uključi Google Workspace u Connected Apps i pomeni @Google Drive sa tačnim imenom fajla. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.sr.md\">Detaljno uputstvo</a>",
   "claude_btn": "Preuzmi looks-right.zip",
@@ -113,5 +113,5 @@
   "chatgpt_more_html": "Preuzmi <a href=\"https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip\">looks-right-gemini.zip</a>, raspakuj ga, nalepi SKILL.md u instrukcije i priloži fajlove 01–09. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.sr.md\">Detaljno uputstvo</a>",
   "cli_meta_html": "Radi sa Codex, Cursor, Antigravity, Gemini CLI i Claude Code. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.sr.md\">Ručne putanje</a> · <a href=\"https://github.com/almightypumpkin/looks-right/releases/latest/download/SHA256SUMS.txt\">SHA256SUMS.txt</a>",
   "footer_links": ["GitHub", "Instalacija", "Promene", "Prijavi izmenu radnje", "Apache-2.0"],
-  "footer_note": "Nezavisan informativni vodič pod Apache-2.0 licencom. Nije povezan ni sa jednim navedenim brendom, prodavnicom ili prevoznikom; uvek proveri aktuelne cene, veličine, takse i uslove povrata na zvaničnim stranicama. Foto Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.0"
+  "footer_note": "Nezavisan informativni skill pod Apache-2.0 licencom. Nije povezan ni sa jednim navedenim brendom, prodavnicom ili kurirskom službom; uvek proveri aktuelne cene, veličine, dažbine i uslove povrata na zvaničnim stranicama. Foto Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.0"
 }

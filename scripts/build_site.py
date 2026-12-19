@@ -133,7 +133,7 @@ def render_page(data: dict, all_langs: list[dict]) -> str:
   <link rel="apple-touch-icon" sizes="180x180" href="{prefix}assets/icon-180.png" />
   <meta name="theme-color" content="#FFFFFF" />
 
-  <link rel="stylesheet" href="{prefix}styles.css?v=9" />
+  <link rel="stylesheet" href="{prefix}styles.css?v=10" />
 </head>
 <body data-copied="{esc(data["copied"])}" data-copy-fallback="{esc(data["copy_fallback"])}">
   <a class="skip-link" href="#main">{esc(data["skip"])}</a>
@@ -305,7 +305,7 @@ def render_page(data: dict, all_langs: list[dict]) -> str:
     </div>
   </footer>
 
-  <script src="{prefix}app.js?v=9" defer></script>
+  <script src="{prefix}app.js?v=10" defer></script>
 </body>
 </html>
 """

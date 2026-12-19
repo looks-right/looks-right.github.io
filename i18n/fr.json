@@ -8,9 +8,9 @@
   "readme_url": "https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/README.fr.md",
   "install_url": "https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.fr.md",
   "meta_title": "Looks Right — Trouvez des vêtements que vous porterez vraiment",
-  "meta_desc": "Un skill d’IA gratuit pour la taille, les matières, vos tenues et le vrai coût livraison comprise — dans Gemini, Claude ou ChatGPT.",
+  "meta_desc": "Un skill d’IA gratuit pour trouver la bonne taille, évaluer la qualité des matières, composer des tenues et connaître le vrai prix livré — dans Gemini, Claude ou ChatGPT.",
   "og_headline": "Trouvez des vêtements que vous porterez vraiment.",
-  "og_sub": "Un skill gratuit taille, matières et vestiaire pour Gemini, Claude et ChatGPT.",
+  "og_sub": "Taille, qualité des matières, tenues et vrai prix livré — dans Gemini, Claude et ChatGPT.",
   "og_meta": "GRATUIT · PRIVÉ · APACHE-2.0",
   "skip": "Aller au contenu",
   "nav_examples": "Exemples",
@@ -18,7 +18,7 @@
   "nav_github": "GitHub",
   "lang_label": "Langue",
   "hero_h1": "Trouvez des vêtements que vous porterez vraiment.",
-  "hero_lead": "Un skill d’IA gratuit pour les tailles, les matières, les tenues et les vrais frais de livraison — dans Gemini, Claude ou ChatGPT.",
+  "hero_lead": "Un skill d’IA gratuit pour trouver la bonne taille, évaluer la qualité des matières, composer des tenues et connaître le vrai prix livré — dans Gemini, Claude ou ChatGPT.",
   "hero_cta": "Ajouter à votre chat",
   "hero_secondary": "Voir des exemples",
   "hero_alt": "Portant minimaliste de mailles et d’essentiels neutres sur cintres en bois",
@@ -35,7 +35,7 @@
       "img": "tile-fit.jpg",
       "alt": "Pile soignée de jeans indigo en lumière de studio",
       "title": "Coupe & taille",
-      "desc": "Compare les mesures à plat, sans deviner.",
+      "desc": "Compare les mesures de vos pièces préférées au lieu de deviner.",
       "ask": "Mon jean taille basse préféré mesure 40 cm à plat à la taille (23 cm de fourche avant). Je commande un pantalon en laine taille haute (31 cm) en ligne — dois-je reprendre 40 cm sur le guide ?",
       "reply_html": "<strong>Non — visez plutôt 37–38 cm à plat.</strong> Une fourche de 31 cm remonte environ 8 cm plus haut vers votre taille naturelle, plus fine. Recopier une ceinture basse crée presque toujours un bâillement dans le dos. Calez d’abord les hanches et ne prévoyez une retouche de taille que sous 3 cm."
     },
@@ -45,9 +45,9 @@
       "img": "tile-fabric.jpg",
       "alt": "Pile de pulls en laine et maille côtelée aux tons neutres",
       "title": "Matière & valeur",
-      "desc": "Vérifie composition, maille et tenue avant de payer.",
-      "ask": "Deux pulls soldés : un « 100 % cachemire » à €110 (poids plume, douceur nuage) et un 100 % mérinos extra-fin à €135 (plus lourd, maille dense double fil). Le cachemire à €110 n’est-il pas une meilleure affaire ?",
-      "reply_html": "<strong>Souvent l’inverse — prenez le mérinos à €135.</strong> Sous €120, un « 100 % cachemire » utilise presque toujours des fibres courtes ou recyclées en simple fil lâche : brossé pour séduire sur cintre, il bouloche et se détend vite aux coudes. Un mérinos dense 2 fils s’assouplit après deux lavages et dure des années. Test rapide en boutique : un poignet qui revient lentement finira par se déformer."
+      "desc": "Vérifie composition, qualité et tenue avant d’acheter.",
+      "ask": "Deux pulls soldés : un « 100 % cachemire » à 110 € (poids plume, douceur nuage) et un 100 % mérinos extra-fin à 135 € (plus lourd, maille dense double fil). Le cachemire à 110 € n’est-il pas une meilleure affaire ?",
+      "reply_html": "<strong>Souvent l’inverse — prenez le mérinos à 135 €.</strong> Sous 120 €, un « 100 % cachemire » utilise presque toujours des fibres courtes ou recyclées en simple fil lâche : brossé pour séduire sur cintre, il bouloche et se détend vite aux coudes. Un mérinos dense 2 fils s’assouplit après deux lavages et dure des années. Test rapide en boutique : étirez le poignet — s’il revient lentement en place, le pull se déformera vite."
     },
     {
       "id": "wardrobe",
@@ -56,23 +56,23 @@
       "alt": "Sélection capsule en gris, écru, denim, marine et lin sur un mur clair",
       "title": "Votre vestiaire",
       "desc": "Compose des tenues à partir de photos de vos pièces.",
-      "ask": "[12 photos de mon dressing + capture d’un sac en cuir bordeaux] J’ai l’impression de ne rien avoir pour dîner dehors sans paraître figée. Propose 3 tenues actuelles avec mes affaires et dis-moi si ce sac vaut le coup.",
-      "reply_html": "<strong>Inutile d’acheter un nouveau blazer — vous avez déjà trois vraies tenues.</strong> 1) Pantalon fluide en laine anthracite, col roulé fin ivoire légèrement rentré, mocassins noirs. 2) Jean droit indigo brut, chemise en popeline blanche (manches roulées une fois), manteau camel sur les épaules. 3) Pantalon anthracite, maille expresso et le sac bordeaux comme seul accent chaud. <strong>Voulez-vous un aperçu visuel réaliste de la tenue 3 avec vos vraies pièces et ce sac avant d’acheter ?</strong>"
+      "ask": "[12 photos de vêtements de mon dressing + photo boutique d’un sac en cuir bordeaux] J’ai l’impression de ne rien avoir pour sortir dîner sans paraître trop stricte. Proposez 3 tenues actuelles avec mes affaires et dites-moi si ce sac vaut vraiment l’achat.",
+      "reply_html": "<strong>Vous avez déjà trois tenues très réussies — et ce sac bordeaux a toute sa place.</strong> 1) Pantalon fluide en laine anthracite, col roulé fin ivoire légèrement rentré, mocassins noirs. 2) Jean droit indigo brut, chemise en popeline blanche avec les manches roulées une fois, manteau camel sur les épaules. 3) Pantalon anthracite, pull brun foncé et le sac bordeaux comme seul accent chaud. <strong>Dites-moi quelle tenue vous voulez voir — je peux générer un aperçu réaliste avec vos vraies pièces et ce sac (ou comparer deux tenues côte à côte) avant d’acheter.</strong>"
     },
     {
       "id": "cost",
       "row": "2",
       "img": "tile-shoes.jpg",
       "alt": "Paire de mocassins en cuir cognac posés sur un tabouret en bois noir mat",
-      "title": "Boutique & coût réel",
+      "title": "Achat & prix réel",
       "desc": "Stock en magasin, port, taxes et retours.",
-      "ask": "Ces mocassins en cuir (EU 41) sont à €220 en boutique ici, €160 + « €15 express » à l’étranger (autre zone douanière, taxes non incluses) ou €185 en ligne dans la région avec retour payant de €18. Quel choix est le plus rentable si je ne connais pas la forme ?",
-      "reply_html": "<strong>Évitez les €160 à l’étranger — c’est le piège le plus cher.</strong> Taxes absentes au paiement : droits, TVA et frais de dossier transporteur (€20–40) font monter la note à <strong>€230–255</strong>, et un retour chaussures hors frontière démarre à €35+. L’e-shop régional à €185 ne vaut que si la pointure est déjà sûre (sinon l’essayage coûte €18). <strong>Appelez d’abord la boutique</strong> — les sites affichent souvent le stock entrepôt ; €220 avec essayage réel reste le plus sûr."
+      "ask": "Ces mocassins en cuir (EU 41) sont à 220 € en boutique en ville, 160 € + « 15 € express » à l’étranger (autre zone douanière, taxes non incluses) ou 185 € sur une boutique en ligne locale avec retour payant de 18 €. Quel choix revient vraiment le moins cher si je ne les ai jamais essayés ?",
+      "reply_html": "<strong>Évitez l’offre à 160 € à l’étranger — c’est elle qui revient le plus cher.</strong> Les taxes ne sont pas comprises dans le prix : droits de douane, TVA et frais de dédouanement du transporteur (20–40 €) portent la note à <strong>230–255 €</strong>, et un retour de chaussures à l’étranger coûte 35 €+. La boutique en ligne locale à 185 € ne vaut le coup que si votre pointure est déjà sûre (sinon l’essayage vous coûte 18 €). <strong>Appelez d’abord la boutique en ville</strong> — le site affiche souvent le stock de l’entrepôt plutôt que celui du magasin ; 220 € avec essayage reste le choix le plus sûr."
     }
   ],
   "spread_alt": "Manteau ceinturé en laine camel sur maille noire devant un mur de pierre grise",
   "spread_heading": "des réponses franches",
-  "spread_text": "Un chat classique flatte la plupart des liens, devine « probablement M » et cite juste le prix affiché. Looks Right compare avec vos pièces fétiches, lit les étiquettes et compte port, taxes et retours avant que vous payiez.",
+  "spread_text": "Un chat classique flatte la plupart des liens, devine « probablement M » et oublie les frais cachés. Looks Right s’appuie sur les mesures de vos pièces préférées, décrypte les étiquettes et calcule livraison, taxes et frais de retour avant l’achat.",
   "statements": [
     { "strong": "Gratuit, sans compte", "rest": "— directement dans Gemini, Claude ou ChatGPT." },
     { "strong": "Privé", "rest": "— vos photos et mesures restent dans votre chat." },
@@ -81,7 +81,7 @@
   "install_heading": "prêt en deux minutes",
   "install_lead": "Fonctionne dans votre langue. Les liens pointent toujours vers la dernière version stable.",
   "starter_label": "Premier message à essayer",
-  "starter_text": "Aide-moi à mesurer mon jean préféré étape par étape.",
+  "starter_text": "Par où commencer ? Montrez-moi ce que vous pouvez faire pour moi.",
   "copy": "Copier",
   "copied": "Copié",
   "copy_fallback": "Sélectionner et copier",
@@ -92,7 +92,7 @@
     "Ouvrez <strong>gemini.google.com → Menu → Customize → Skills → Create → Upload</strong> (supprimez une ancienne copie et actualisez d’abord).",
     "Dans un nouveau chat, tapez <strong>@</strong> et choisissez <strong>looks-right</strong>."
   ],
-  "gemini_note": "Envie de partager ? Envoyez le lien de cette page — le bouton Partager de Gemini casse actuellement l’accès aux fichiers du skill.",
+  "gemini_note": "Envie de partager ce skill ? Envoyez le lien de cette page — le bouton Partager de Gemini omet actuellement les fichiers de référence du skill.",
   "gemini_more_summary": "Gems & Google Drive +",
   "gemini_more_html": "Pour un Gem, décompressez le ZIP, collez le texte de SKILL.md dans les instructions et ajoutez les fichiers 01–09. Pour lire une note de mesures sur Drive, activez Google Workspace et mentionnez @Google Drive suivi du nom du fichier. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.fr.md\">Guide complet</a>",
   "claude_btn": "Télécharger looks-right.zip",
@@ -113,5 +113,5 @@
   "chatgpt_more_html": "Téléchargez <a href=\"https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip\">looks-right-gemini.zip</a>, décompressez, collez SKILL.md dans les instructions et joignez les fichiers 01–09. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.fr.md\">Guide complet</a>",
   "cli_meta_html": "Compatible avec Codex, Cursor, Antigravity, Gemini CLI et Claude Code. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.fr.md\">Chemins manuels</a> · <a href=\"https://github.com/almightypumpkin/looks-right/releases/latest/download/SHA256SUMS.txt\">SHA256SUMS.txt</a>",
   "footer_links": ["GitHub", "Installation", "Journal", "Signaler un changement", "Apache-2.0"],
-  "footer_note": "Référence indépendante sous licence Apache-2.0. Non affilié aux marques, boutiques ou transporteurs cités ; vérifiez toujours prix, tailles, taxes et retours sur les pages officielles. Photos Unsplash : Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.0"
+  "footer_note": "Skill d’information indépendant sous licence Apache-2.0. Non affilié aux marques, boutiques ou transporteurs cités ; vérifiez toujours prix, tailles, taxes et retours sur les pages officielles. Photos Unsplash : Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.0"
 }

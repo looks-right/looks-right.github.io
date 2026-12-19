@@ -8,9 +8,9 @@
   "readme_url": "https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/README.it.md",
   "install_url": "https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.it.md",
   "meta_title": "Looks Right — Trova capi che indosserai davvero",
-  "meta_desc": "Una skill AI gratuita per taglie, tessuti, abbinamenti dal tuo armadio e costo reale con spedizione — in Gemini, Claude o ChatGPT.",
+  "meta_desc": "Una skill AI gratuita per azzeccare la taglia, valutare la qualità dei tessuti, creare abbinamenti dal tuo armadio e calcolare il costo reale con spedizione — in Gemini, Claude o ChatGPT.",
   "og_headline": "Trova capi che indosserai davvero.",
-  "og_sub": "Skill gratuita per taglia, tessuti e guardaroba in Gemini, Claude e ChatGPT.",
+  "og_sub": "Taglia, qualità dei tessuti, abbinamenti e costo reale con spedizione — in Gemini, Claude e ChatGPT.",
   "og_meta": "GRATIS · PRIVATO · APACHE-2.0",
   "skip": "Vai al contenuto",
   "nav_examples": "Esempi",
@@ -18,7 +18,7 @@
   "nav_github": "GitHub",
   "lang_label": "Lingua",
   "hero_h1": "Trova capi che indosserai davvero.",
-  "hero_lead": "Una skill AI gratuita per taglie, tessuti, abbinamenti e costi reali di consegna — dentro Gemini, Claude o ChatGPT.",
+  "hero_lead": "Una skill AI gratuita per azzeccare la taglia, valutare la qualità dei tessuti, creare abbinamenti e calcolare il costo reale con spedizione — dentro Gemini, Claude o ChatGPT.",
   "hero_cta": "Aggiungi alla chat",
   "hero_secondary": "Vedi esempi",
   "hero_alt": "Appendino minimalista con maglieria e capi essenziali neutri su grucce in legno",
@@ -35,7 +35,7 @@
       "img": "tile-fit.jpg",
       "alt": "Pila ordinata di jeans indaco con luce da studio",
       "title": "Vestibilità",
-      "desc": "Confronta misure in piano invece di indovinare.",
+      "desc": "Confronta le misure dei capi che ti stanno bene, senza tirare a indovinare.",
       "ask": "I miei jeans preferiti a vita bassa misurano 40 cm in piano in vita (23 cm di cavallo anteriore). Sto ordinando pantaloni in lana a vita alta (31 cm) online — scelgo ancora 40 cm in tabella?",
       "reply_html": "<strong>No — cerca 37–38 cm in piano.</strong> Un cavallo da 31 cm sale circa 8 cm più in alto, verso il punto vita naturale più stretto. Copiare una vita bassa è il motivo principale per cui i pantaloni alti fanno difetto dietro. Scegli prima sui fianchi e considera una ripresa solo entro 3 cm."
     },
@@ -45,9 +45,9 @@
       "img": "tile-fabric.jpg",
       "alt": "Pila di maglioni in lana e maglia a coste in toni neutri",
       "title": "Tessuto e valore",
-      "desc": "Controlla fibre, trama e durata prima di pagare.",
+      "desc": "Valuta composizione, qualità e durata prima di comprare.",
       "ask": "Due maglioni in saldo: uno «100% cashmere» a €110 (leggerissimo, morbido come una nuvola) e l’altro 100% merino extrafine a €135 (più corposo, maglia fitta a 2 capi). Il cashmere a €110 non conviene di più?",
-      "reply_html": "<strong>Di solito è il contrario — prendi il merino a €135.</strong> Sotto €120 il «100% cashmere» usa quasi sempre fibre corte o riciclate lavorate a 1 filo largo: spazzolato per colpire al tatto, poi fa pallini e cede sui gomiti in poche settimane. Un merino fitto a 2 capi si ammorbidisce dopo due lavaggi e dura anni. Test rapido in negozio: se il polsino torna indietro lentamente, cederà."
+      "reply_html": "<strong>Di solito è il contrario — prendi il merino a €135.</strong> Sotto €120 il «100% cashmere» usa quasi sempre fibre corte o riciclate lavorate a 1 filo largo: spazzolato per colpire al tatto, poi fa pallini e cede sui gomiti in poche settimane. Un merino fitto a 2 capi si ammorbidisce dopo due lavaggi e dura anni. Test rapido in negozio: tira leggermente il polsino — se torna indietro lentamente, il maglione si lascerà andare."
     },
     {
       "id": "wardrobe",
@@ -56,23 +56,23 @@
       "alt": "Selezione capsula in grigio, panna, denim, blu navy e lino appesa a una parete chiara",
       "title": "Il tuo armadio",
       "desc": "Crea abbinamenti partendo dalle foto dei tuoi capi.",
-      "ask": "[12 foto dell’armadio + screenshot di una borsa in pelle bordeaux] Mi sembra di non avere nulla per uscire a cena senza risultare rigida. Crea 3 look moderni con ciò che possiedo e dimmi se questa borsa serve davvero.",
-      "reply_html": "<strong>Nessun nuovo blazer da comprare — hai già tre ottimi look.</strong> 1) Pantaloni ampi in lana antracite, dolcevita sottile avorio leggermente rimborsato, mocassini neri. 2) Jeans dritti indaco, camicia bianca in popeline (polsini girati una volta), cappotto cammello sulle spalle. 3) Pantaloni antracite, maglia espresso e borsa bordeaux come unico accento caldo. <strong>Vuoi che generi un’anteprima realistica del look 3 con i tuoi capi reali e quella borsa prima di acquistare?</strong>"
+      "ask": "[12 foto di capi del mio armadio + foto dal negozio di una borsa in pelle bordeaux] Mi sembra di non avere nulla per uscire a cena senza risultare troppo formale. Crea 3 look attuali con i miei capi e dimmi se questa borsa ha davvero senso.",
+      "reply_html": "<strong>Hai già tre ottimi look nel tuo armadio — e la borsa bordeaux ci sta benissimo.</strong> 1) Pantaloni ampi in lana antracite, dolcevita sottile avorio leggermente infilato nei pantaloni, mocassini neri. 2) Jeans dritti indaco, camicia bianca in popeline con i polsini girati una volta, cappotto cammello sulle spalle. 3) Pantaloni antracite, maglione marrone scuro e borsa bordeaux come unico accento caldo. <strong>Dimmi quale look vuoi vedere — posso generare un’anteprima realistica con i tuoi capi e quella borsa (o confrontare due look affiancati) prima di acquistare.</strong>"
     },
     {
       "id": "cost",
       "row": "2",
       "img": "tile-shoes.jpg",
       "alt": "Paio di mocassini in pelle cuoio appoggiati su uno sgabello nero opaco",
-      "title": "In negozio e costo totale",
+      "title": "Negozio e costo",
       "desc": "Disponibilità, spedizione, dazi e resi reali.",
-      "ask": "Questi mocassini in pelle (EU 41) costano €220 in un negozio qui, €160 + «€15 espresso» su un sito estero (altra zona doganale, tasse escluse) oppure €185 in uno shop regionale con reso a €18. Cosa conviene davvero se non ho mai provato la forma?",
-      "reply_html": "<strong>Salta l’opzione da €160 dall’estero — è la trappola più cara.</strong> Tasse escluse al checkout: dazio, IVA e pratica corriere (€20–40) portano il totale a <strong>€230–255</strong>, e restituire scarpe all’estero parte da €35+. Lo shop regionale a €185 conviene solo se conosci già la calzata (altrimenti paghi €18 per provarle). <strong>Chiama prima il negozio locale</strong> — molti siti mostrano il magazzino online; €220 con prova dal vivo resta la scelta più sicura."
+      "ask": "Questi mocassini in pelle (EU 41) costano €220 in un negozio in città, €160 + «€15 espresso» su un sito estero (altra zona doganale, tasse escluse) oppure €185 in un negozio online locale con reso a €18. Cosa conviene davvero se non li ho ancora provati?",
+      "reply_html": "<strong>Lascia perdere i €160 dall’estero — alla fine è l’opzione più cara.</strong> Le tasse non sono incluse nel prezzo: dazi, IVA e oneri di sdoganamento del corriere (€20–40) portano il totale a <strong>€230–255</strong>, e restituire scarpe all’estero costa €35+. Il negozio online locale a €185 conviene solo se conosci già la tua taglia (altrimenti paghi €18 solo per provarli). <strong>Chiama prima il negozio in città</strong> — i siti mostrano spesso la disponibilità del magazzino online, non del punto vendita; €220 potendoli provare resta la scelta più sicura."
     }
   ],
   "spread_alt": "Cappotto in lana cammello con cintura sopra maglia nera davanti a un muro di pietra grigia",
   "spread_heading": "risposte sincere",
-  "spread_text": "Una chat normale approva quasi ogni link, tira a indovinare «probabilmente M» e legge solo il cartellino. Looks Right parte dai capi che già ami, controlla le etichette e somma spedizione, tasse e resi reali prima che tu paghi.",
+  "spread_text": "Una chat normale approva quasi ogni link, tira a indovinare «probabilmente M» e ignora i costi nascosti. Looks Right parte dalle misure dei capi che già ami, analizza i tessuti e calcola spedizione, tasse e costi di reso prima dell’acquisto.",
   "statements": [
     { "strong": "Gratis, senza account", "rest": "— funziona in Gemini, Claude o ChatGPT." },
     { "strong": "Privato", "rest": "— foto e misure restano nella tua chat." },
@@ -81,7 +81,7 @@
   "install_heading": "pronto in due minuti",
   "install_lead": "Funziona nella tua lingua. I download puntano sempre all’ultima versione stabile.",
   "starter_label": "Primo messaggio da provare",
-  "starter_text": "Aiutami a misurare i miei jeans preferiti passo dopo passo.",
+  "starter_text": "Da dove iniziamo? Mostrami in cosa puoi aiutarmi.",
   "copy": "Copia",
   "copied": "Copiato",
   "copy_fallback": "Seleziona e copia",
@@ -92,7 +92,7 @@
     "Apri <strong>gemini.google.com → Menu → Customize → Skills → Create → Upload</strong> (elimina prima eventuali vecchie copie e aggiorna la pagina).",
     "In una nuova chat digita <strong>@</strong> e scegli <strong>looks-right</strong>."
   ],
-  "gemini_note": "Vuoi condividerlo? Invia il link di questa pagina — il tasto Share di Gemini al momento blocca l’accesso ai file della skill.",
+  "gemini_note": "Vuoi condividere questa skill? Invia il link di questa pagina — il pulsante Condividi di Gemini al momento esclude i file di riferimento della skill.",
   "gemini_more_summary": "Gems e Google Drive +",
   "gemini_more_html": "Per un Gem, estrai lo ZIP, incolla il corpo di SKILL.md nelle istruzioni e carica i file 01–09 come conoscenza. Per leggere le tue misure su Drive, attiva Google Workspace e cita @Google Drive con il nome esatto del file. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.it.md\">Guida completa</a>",
   "claude_btn": "Scarica looks-right.zip",
@@ -113,5 +113,5 @@
   "chatgpt_more_html": "Scarica <a href=\"https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip\">looks-right-gemini.zip</a>, estrailo, incolla SKILL.md nelle istruzioni e allega i file 01–09. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.it.md\">Guida completa</a>",
   "cli_meta_html": "Compatibile con Codex, Cursor, Antigravity, Gemini CLI e Claude Code. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.it.md\">Percorsi manuali</a> · <a href=\"https://github.com/almightypumpkin/looks-right/releases/latest/download/SHA256SUMS.txt\">SHA256SUMS.txt</a>",
   "footer_links": ["GitHub", "Installazione", "Modifiche", "Segnala un cambio", "Apache-2.0"],
-  "footer_note": "Riferimento informativo indipendente con licenza Apache-2.0. Non affiliato ad alcun marchio, negozio o corriere citato; verifica sempre prezzi, taglie, tasse e resi sulle pagine ufficiali. Foto Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.0"
+  "footer_note": "Skill informativa indipendente con licenza Apache-2.0. Non affiliata ad alcun marchio, negozio o corriere citato; verifica sempre prezzi, taglie, tasse e resi sulle pagine ufficiali. Foto Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.0"
 }

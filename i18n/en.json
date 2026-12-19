@@ -8,9 +8,9 @@
   "readme_url": "https://github.com/almightypumpkin/looks-right",
   "install_url": "https://github.com/almightypumpkin/looks-right/blob/main/INSTALL.md",
   "meta_title": "Looks Right — Find clothes you’ll actually wear",
-  "meta_desc": "A free AI skill for sizing, fabrics, outfits and true delivery costs — inside Gemini, Claude or ChatGPT.",
+  "meta_desc": "A free AI skill for getting your size right, judging fabric quality, styling outfits and checking real delivered prices — in Gemini, Claude or ChatGPT.",
   "og_headline": "Find clothes you’ll actually wear.",
-  "og_sub": "A free sizing, fabric and wardrobe skill for Gemini, Claude and ChatGPT.",
+  "og_sub": "Sizing, fabric quality, outfits and true delivered prices — in Gemini, Claude and ChatGPT.",
   "og_meta": "FREE · PRIVATE · APACHE-2.0",
   "skip": "Skip to content",
   "nav_examples": "Examples",
@@ -18,7 +18,7 @@
   "nav_github": "GitHub",
   "lang_label": "Language",
   "hero_h1": "Find clothes you’ll actually wear.",
-  "hero_lead": "A free AI skill for sizing, fabrics, outfits and true delivery costs — inside Gemini, Claude or ChatGPT.",
+  "hero_lead": "A free AI skill for getting your size right, judging fabric quality, styling outfits and checking real delivered prices — in Gemini, Claude or ChatGPT.",
   "hero_cta": "Add to your chat",
   "hero_secondary": "See examples",
   "hero_alt": "Row of minimalist neutral knitwear and cotton essentials on wooden hangers",
@@ -35,7 +35,7 @@
       "img": "tile-fit.jpg",
       "alt": "Folded indigo denim jeans stacked neatly in studio light",
       "title": "Fit check",
-      "desc": "Compare flat measurements, not guesses.",
+      "desc": "Matches measurements from clothes that fit you — no guessing.",
       "ask": "My favourite low-rise jeans measure 40 cm flat at the waist (23 cm front rise). I’m ordering high-rise wool trousers (31 cm rise) online — should I pick the same 40 cm waist on their chart?",
       "reply_html": "<strong>No — look for 37–38 cm flat instead.</strong> A 31 cm rise sits ~8 cm higher near your narrower natural waist. Matching a low-rise waistband is the main reason high-rise trousers gape at the back; match hip width first and only plan to tailor the waist if it’s within 3 cm."
     },
@@ -45,9 +45,9 @@
       "img": "tile-fabric.jpg",
       "alt": "Stack of folded wool and ribbed cashmere sweaters in neutral tones",
       "title": "Fabric & value",
-      "desc": "Check blends, weave and wear before paying.",
+      "desc": "Checks fabric composition, quality and durability before you buy.",
       "ask": "Two winter sweaters on sale: one says “100% cashmere” for €110 (featherlight, feels cloud-soft), the other is 100% extra-fine merino wool for €135 (heavier, crisper feel, dense 2-ply knit). Isn’t the €110 cashmere obviously the better deal?",
-      "reply_html": "<strong>Usually the opposite — take the €135 merino.</strong> Sub-€120 “100% cashmere” almost always uses short-staple or recycled fibres in a loose 1-ply knit: brushed to feel cloud-soft on the rack, then pills heavily and bags out at the elbows within weeks. Dense 2-ply merino softens after two washes, holds its cuffs and lasts years. Test the cuff in-store: slow snap-back means it will stretch out."
+      "reply_html": "<strong>Usually the opposite — take the €135 merino.</strong> Sub-€120 “100% cashmere” almost always uses short-staple or recycled fibres in a loose 1-ply knit: brushed to feel cloud-soft on the rack, then pills heavily and bags out at the elbows within weeks. Dense 2-ply merino softens after two washes, holds its cuffs and lasts years. Quick in-store test: stretch a cuff — if it springs back slowly, the sweater will lose its shape."
     },
     {
       "id": "wardrobe",
@@ -56,8 +56,8 @@
       "alt": "Capsule selection of grey, cream, denim, navy and linen garments hanging against a pale wall",
       "title": "Own wardrobe",
       "desc": "Build outfits from photos of what you own.",
-      "ask": "[12 closet photos attached + screenshot of a burgundy leather bag] I feel like I have nothing to wear to evening dinners without looking stiff. Build 3 modern outfits from what I own — and tell me if this bag actually earns its keep.",
-      "reply_html": "<strong>Skip buying a new blazer — you already have three strong looks.</strong> 1) Relaxed charcoal wool trousers, ivory fine turtleneck loosely tucked, black loafers. 2) Raw indigo straight jeans, crisp white poplin shirt (sleeves rolled once), camel coat over shoulders. 3) Charcoal trousers, dark espresso knit and the burgundy bag as your sole warm accent. <strong>Want me to generate a realistic visual preview of Outfit 3 using your actual pieces and that bag before you buy?</strong>"
+      "ask": "[12 photos of clothes from my closet + store photo of a burgundy leather bag] I feel like I have nothing to wear for dinner out without looking stiff. Build 3 modern outfits from what I own — and tell me if this bag actually earns its keep.",
+      "reply_html": "<strong>You already have three strong looks — and the burgundy bag earns its keep.</strong> 1) Relaxed charcoal wool trousers, fine ivory turtleneck loosely tucked in, black loafers. 2) Straight dark-indigo jeans, crisp white poplin shirt with sleeves rolled once, camel wool coat over your shoulders. 3) Charcoal trousers, dark brown knit sweater and the burgundy bag as your sole warm accent. <strong>Tell me which look you want to see — I can generate a realistic preview with your actual pieces and that bag (or compare two looks side by side) before you buy.</strong>"
     },
     {
       "id": "cost",
@@ -66,13 +66,13 @@
       "alt": "Pair of cognac brown leather penny loafers resting on a matte black wooden stool",
       "title": "Local & total cost",
       "desc": "Store stock, shipping, duties and returns.",
-      "ask": "These leather loafers (EU 41) are €220 at a shop in town, €160 + “€15 express” on an overseas site (different customs zone, taxes unpaid), or €185 at a regional online store with an €18 paid return. Which route is actually cheapest if I haven’t tried this last?",
-      "reply_html": "<strong>Skip the €160 overseas option — it’s the costliest trap.</strong> Taxes aren’t included at checkout: duty, VAT and courier brokerage (€20–40) push it to <strong>€230–255</strong>, and returning shoes abroad starts at €35+. The €185 regional shop only wins if you already know your fit (otherwise you pay €18 to try them on). <strong>Call the local shop first</strong> — websites often show warehouse stock, not shelf stock; €220 with a live try-on is the safest buy."
+      "ask": "These leather loafers (EU 41) are €220 at a shop in town, €160 + “€15 express” on an overseas site (different customs zone, taxes unpaid), or €185 at a local online store with an €18 return fee. Which option actually works out cheapest if I haven’t tried them on yet?",
+      "reply_html": "<strong>Skip the €160 overseas listing — it ends up costing the most.</strong> Taxes aren’t included in the price: import duty, VAT and courier customs-clearance fees (€20–40) push the total to <strong>€230–255</strong>, and returning shoes abroad costs €35+. The €185 local online store only makes sense if you already know your size (otherwise you’re paying €18 just to try them on). <strong>Call the shop in town first</strong> — websites often show warehouse stock rather than what’s actually in store; €220 with a try-on is the safest call."
     }
   ],
   "spread_alt": "Tailored belted camel wool coat layered over black knitwear against a grey stone wall",
   "spread_heading": "straight answers",
-  "spread_text": "Regular AI chats flatter most links, guess “probably M” and quote sticker prices. Looks Right compares garments you already love, reads fibre labels and counts shipping, taxes and real return friction before you pay.",
+  "spread_text": "Regular AI chats flatter most links, guess “probably M” and ignore hidden costs. Looks Right uses measurements from clothes you already love, reads fabric compositions and factors in shipping, taxes and return costs before you buy.",
   "statements": [
     { "strong": "Free, no account", "rest": "— works inside Gemini, Claude or ChatGPT." },
     { "strong": "Private", "rest": "— your photos and measurements stay in your chat." },
@@ -81,7 +81,7 @@
   "install_heading": "add in two minutes",
   "install_lead": "Works in any language. Downloads always track the latest stable version.",
   "starter_label": "First message to try",
-  "starter_text": "Help me measure my favourite jeans one step at a time.",
+  "starter_text": "Where should we start? Show me what you can help with.",
   "copy": "Copy",
   "copied": "Copied",
   "copy_fallback": "Select & copy",
@@ -92,7 +92,7 @@
     "Open <strong>gemini.google.com → Menu → Customize → Skills → Create → Upload</strong> (delete any older copy and refresh first).",
     "In a new chat, type <strong>@</strong> and choose <strong>looks-right</strong>."
   ],
-  "gemini_note": "Sharing with a friend? Send this page link — Gemini’s Share button currently breaks skill files.",
+  "gemini_note": "Want to share this skill? Send the link to this page — Gemini’s built-in Share button currently drops the skill’s reference files.",
   "gemini_more_summary": "Gems & Google Drive +",
   "gemini_more_html": "For a Gem, unzip the file, paste the body of SKILL.md into Instructions and upload files 01–09 as knowledge. To read a personal sizing note from Drive, enable Google Workspace under Connected Apps and mention @Google Drive followed by the filename. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/INSTALL.md\">Full guide</a>",
   "claude_btn": "Download looks-right.zip",
@@ -113,5 +113,5 @@
   "chatgpt_more_html": "Download <a href=\"https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip\">looks-right-gemini.zip</a>, unzip it, paste the body of SKILL.md into Instructions and attach files 01–09. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/INSTALL.md\">Full guide</a>",
   "cli_meta_html": "Works with Codex, Cursor, Antigravity, Gemini CLI and Claude Code. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/INSTALL.md\">Manual paths</a> · <a href=\"https://github.com/almightypumpkin/looks-right/releases/latest/download/SHA256SUMS.txt\">SHA256SUMS.txt</a>",
   "footer_links": ["GitHub", "Install guide", "Changelog", "Report a store change", "Apache-2.0"],
-  "footer_note": "Independent informational reference under Apache-2.0. Not affiliated with any listed brand, retailer or carrier; verify live prices, sizing, taxes and return terms on official pages. Photos via Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.0"
+  "footer_note": "Independent informational skill under Apache-2.0. Not affiliated with any listed brand, retailer or carrier; verify live prices, sizing, taxes and return terms on official pages. Photos via Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.0"
 }

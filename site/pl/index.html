@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Looks Right — Znajdź ubrania, które naprawdę będziesz nosić</title>
-  <meta name="description" content="Darmowy skill AI do doboru rozmiaru, oceny tkanin, zestawów z Twojej szafy i pełnego kosztu dostawy — w Gemini, Claude lub ChatGPT." />
+  <meta name="description" content="Darmowy skill AI do doboru rozmiaru, oceny jakości tkanin, układania zestawów z Twojej szafy i liczenia pełnej ceny z dostawą — w Gemini, Claude lub ChatGPT." />
   <link rel="canonical" href="https://looks-right.github.io/pl/" />
   <link rel="alternate" hreflang="de" href="https://looks-right.github.io/de/" />
   <link rel="alternate" hreflang="en" href="https://looks-right.github.io/" />
@@ -21,7 +21,7 @@
   <meta property="og:locale" content="pl_PL" />
   <meta property="og:site_name" content="Looks Right" />
   <meta property="og:title" content="Looks Right — Znajdź ubrania, które naprawdę będziesz nosić" />
-  <meta property="og:description" content="Darmowy skill do rozmiaru, tkanin i szafy w Gemini, Claude i ChatGPT." />
+  <meta property="og:description" content="Dobór rozmiaru, jakość tkanin, zestawy i realna cena z dostawą — w Gemini, Claude i ChatGPT." />
   <meta property="og:url" content="https://looks-right.github.io/pl/" />
   <meta property="og:image" content="https://looks-right.github.io/assets/og-image-pl.png" />
   <meta property="og:image:width" content="1280" />
@@ -29,7 +29,7 @@
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Looks Right — Znajdź ubrania, które naprawdę będziesz nosić" />
-  <meta name="twitter:description" content="Darmowy skill do rozmiaru, tkanin i szafy w Gemini, Claude i ChatGPT." />
+  <meta name="twitter:description" content="Dobór rozmiaru, jakość tkanin, zestawy i realna cena z dostawą — w Gemini, Claude i ChatGPT." />
   <meta name="twitter:image" content="https://looks-right.github.io/assets/og-image-pl.png" />
 
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
@@ -37,7 +37,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/icon-180.png" />
   <meta name="theme-color" content="#FFFFFF" />
 
-  <link rel="stylesheet" href="../styles.css?v=9" />
+  <link rel="stylesheet" href="../styles.css?v=10" />
 </head>
 <body data-copied="Skopiowano" data-copy-fallback="Zaznacz i skopiuj">
   <a class="skip-link" href="#main">Przejdź do treści</a>
@@ -75,7 +75,7 @@
       <div class="container">
         <div class="hero-copy">
           <h1>Znajdź ubrania, które naprawdę będziesz nosić.</h1>
-          <p class="hero-lead">Darmowy skill AI do rozmiaru, tkanin, zestawów i prawdziwych kosztów dostawy — w Gemini, Claude lub ChatGPT.</p>
+          <p class="hero-lead">Darmowy skill AI do doboru rozmiaru, oceny jakości tkanin, układania zestawów i liczenia pełnej ceny z dostawą — w Gemini, Claude lub ChatGPT.</p>
           <div class="hero-actions">
             <a class="btn-dark" href="#install">Dodaj do czatu</a>
             <a class="link-quiet" href="#examples">Zobacz przykłady</a>
@@ -103,17 +103,17 @@
               <span class="tile-title">Dopasowanie</span>
               <span class="tile-state" aria-hidden="true"></span>
             </span>
-            <span class="tile-desc">Porównuje wymiary na płasko zamiast zgadywać.</span>
+            <span class="tile-desc">Porównuje wymiary Twoich ulubionych ubrań, zamiast zgadywać rozmiar.</span>
           </button>
           <button class="tile-btn" type="button" data-row="1" data-drawer-target="panel-fabric" aria-controls="panel-fabric" aria-expanded="false">
             <span class="tile-media">
               <img src="../assets/photos/tile-fabric.jpg" width="720" height="900" alt="Stos złożonych wełnianych swetrów i prążkowanej dzianiny w neutralnych kolorach" loading="lazy" />
             </span>
             <span class="tile-head">
-              <span class="tile-title">Tkanina i wartość</span>
+              <span class="tile-title">Tkaniny i cena</span>
               <span class="tile-state" aria-hidden="true"></span>
             </span>
-            <span class="tile-desc">Sprawdza skład, splot i trwałość przed zakupem.</span>
+            <span class="tile-desc">Ocenia skład, jakość i trwałość materiału przed zakupem.</span>
           </button>
           <button class="tile-btn" type="button" data-row="2" data-drawer-target="panel-wardrobe" aria-controls="panel-wardrobe" aria-expanded="false">
             <span class="tile-media">
@@ -130,10 +130,10 @@
               <img src="../assets/photos/tile-shoes.jpg" width="720" height="900" alt="Para brązowych skórzanych mokasynów na czarnym drewnianym stołku" loading="lazy" />
             </span>
             <span class="tile-head">
-              <span class="tile-title">Na miejscu i pełny koszt</span>
+              <span class="tile-title">Cena i przymiarka</span>
               <span class="tile-state" aria-hidden="true"></span>
             </span>
-            <span class="tile-desc">Stan w sklepie, wysyłka, cło i zwroty.</span>
+            <span class="tile-desc">Dostępność w sklepie, wysyłka, cło i zwroty.</span>
           </button>
 
           <div class="example-drawer" id="example-drawer" hidden>
@@ -141,7 +141,7 @@
               <div class="drawer-grid">
                 <div>
                   <p class="drawer-label">Dopasowanie · Pytasz</p>
-                  <p class="drawer-ask">Moje ulubione dżinsy z niskim stanem mają 40 cm na płasko w pasie (stan z przodu 23 cm). Zamawiam wełniane spodnie z wysokim stanem (31 cm) online — wybrać te same 40 cm z tabeli?</p>
+                  <p class="drawer-ask">Moje ulubione dżinsy z niskim stanem mają 40 cm w pasie na płasko (wysokość stanu z przodu 23 cm). Zamawiam online wełniane spodnie z wysokim stanem (31 cm) — wybrać te same 40 cm z tabeli?</p>
                   <a class="link-quiet" href="#install">Wypróbuj na swoich rzeczach</a>
                 </div>
                 <div>
@@ -149,15 +149,15 @@
                     <p class="drawer-label">Looks Right</p>
                     <button class="btn-close" type="button" data-drawer-close>Zamknij ×</button>
                   </div>
-                  <p class="drawer-reply"><strong>Nie — szukaj 37–38 cm na płasko.</strong> Stan 31 cm wypada ok. 8 cm wyżej, bliżej węższej talii. Powielenie niskiego pasa to najczęstszy powód odstawania spodni z tyłu. Najpierw dopasuj biodra, a zwężenie pasa zakładaj tylko do 3 cm.</p>
+                  <p class="drawer-reply"><strong>Nie — szukaj 37–38 cm na płasko.</strong> Stan 31 cm wypada ok. 8 cm wyżej, bliżej węższej linii talii. Przeniesienie wymiaru z niskich dżinsów to najczęstszy powód odstawania spodni na plecach. Najpierw dopasuj biodra, a zwężenie pasa zakładaj tylko w granicach 3 cm.</p>
                 </div>
               </div>
             </div>
             <div class="drawer-panel" id="panel-fabric" hidden>
               <div class="drawer-grid">
                 <div>
-                  <p class="drawer-label">Tkanina i wartość · Pytasz</p>
-                  <p class="drawer-ask">Dwa swetry na wyprzedaży: jeden „100% kaszmir” za €110 (piórkowo lekki, miękki jak chmurka), drugi to 100% merino extra-fine za €135 (cięższy, gęsty splot z 2 nitek). Czy kaszmir za €110 nie jest lepszą okazją?</p>
+                  <p class="drawer-label">Tkaniny i cena · Pytasz</p>
+                  <p class="drawer-ask">Dwa swetry na wyprzedaży: jeden to „100% kaszmir” za 110 € (lekki jak piórko, miękki jak chmurka), drugi — 100% wełna merino extra-fine za 135 € (cięższy, gęsty splot z 2 nitek). Czy kaszmir za 110 € nie jest lepszą okazją?</p>
                   <a class="link-quiet" href="#install">Wypróbuj na swoich rzeczach</a>
                 </div>
                 <div>
@@ -165,7 +165,7 @@
                     <p class="drawer-label">Looks Right</p>
                     <button class="btn-close" type="button" data-drawer-close>Zamknij ×</button>
                   </div>
-                  <p class="drawer-reply"><strong>Zwykle odwrotnie — weź merino za €135.</strong> „100% kaszmir” poniżej €120 niemal zawsze powstaje z krótkich lub recyklingowanych włókien w luźnej 1-nitkowej dzianinie: drapanie daje miękkość na wieszaku, ale po kilku tygodniach mocno się mechaci i wypycha na łokciach. Gęsty 2-ply merino mięknie po dwóch praniach i trzyma formę latami. Szybki test w sklepie: wolny powrót ściągacza oznacza rozciąganie.</p>
+                  <p class="drawer-reply"><strong>Zwykle odwrotnie — wybierz merino za 135 €.</strong> „100% kaszmir” poniżej 120 € niemal zawsze powstaje z krótkich lub recyklingowanych włókien w luźnej, jednonitkowej dzianinie: drapanie daje miękkość na wieszaku, ale po kilku tygodniach mocno się mechaci i wypycha na łokciach. Gęsty dwunitkowy merino mięknie po dwóch praniach i trzyma formę latami. Szybki test w sklepie: rozciągnij ściągacz — jeśli wolno wraca na miejsce, sweter szybko się rozciągnie.</p>
                 </div>
               </div>
             </div>
@@ -173,7 +173,7 @@
               <div class="drawer-grid">
                 <div>
                   <p class="drawer-label">Własna szafa · Pytasz</p>
-                  <p class="drawer-ask">[12 zdjęć szafy + zrzut ekranu bordowej skórzanej torebki] Mam wrażenie, że nie mam w czym wyjść wieczorem na kolację bez sztywnego efektu. Ułóż 3 nowoczesne zestawy z tego, co mam, i oceń, czy ta torebka się obroni.</p>
+                  <p class="drawer-ask">[12 zdjęć ubrań z mojej szafy + zdjęcie ze sklepu bordowej skórzanej torebki] Mam wrażenie, że nie mam w czym pójść do restauracji, żeby nie wyglądać zbyt oficjalnie. Ułóż 3 nowoczesne zestawy z moich rzeczy i powiedz, czy ta torebka ma sens.</p>
                   <a class="link-quiet" href="#install">Wypróbuj na swoich rzeczach</a>
                 </div>
                 <div>
@@ -181,15 +181,15 @@
                     <p class="drawer-label">Looks Right</p>
                     <button class="btn-close" type="button" data-drawer-close>Zamknij ×</button>
                   </div>
-                  <p class="drawer-reply"><strong>Nie kupuj nowej marynarki — masz już trzy świetne zestawy.</strong> 1) Luźne grafitowe spodnie wełniane, cienki golf w kolorze kości słoniowej (lekko wpuszczony), czarne mokasyny. 2) Proste ciemne dżinsy, biała koszula z popeliny (rękawy podwinięte raz), płaszcz camel na ramiona. 3) Grafitowe spodnie, sweter espresso i bordowa torebka jako jedyny ciepły akcent. <strong>Wygenerować realistyczną wizualizację zestawu 3 z Twoich rzeczy i tej torebki przed zakupem?</strong></p>
+                  <p class="drawer-reply"><strong>Masz już w szafie trzy mocne zestawy — a bordowa torebka naprawdę tu pasuje.</strong> 1) Luźne grafitowe spodnie wełniane, cienki golf w kolorze ecru lekko wpuszczony w pas, czarne mokasyny. 2) Proste ciemne dżinsy, biała koszula z popeliny z raz podwiniętymi rękawami, piaskowy płaszcz zarzucony na ramiona. 3) Grafitowe spodnie, ciemnobrązowy sweter i bordowa torebka jako jedyny ciepły akcent. <strong>Napisz, który zestaw chcesz zobaczyć — mogę wygenerować realistyczny podgląd z Twoich ubrań i tej torebki (albo porównać dwa zestawy obok siebie) przed zakupem.</strong></p>
                 </div>
               </div>
             </div>
             <div class="drawer-panel" id="panel-cost" hidden>
               <div class="drawer-grid">
                 <div>
-                  <p class="drawer-label">Na miejscu i pełny koszt · Pytasz</p>
-                  <p class="drawer-ask">Te skórzane mokasyny (EU 41) kosztują €220 w sklepie na miejscu, €160 + „€15 ekspres” za granicą (inna strefa celna, bez podatków) lub €185 w regionalnym sklepie online z płatnym zwrotem €18. Co realnie wyjdzie najtaniej bez znajomości kopyta?</p>
+                  <p class="drawer-label">Cena i przymiarka · Pytasz</p>
+                  <p class="drawer-ask">Te skórzane mokasyny (EU 41) kosztują 220 € w sklepie stacjonarnym, 160 € + „15 € ekspres” na zagranicznej stronie (inna strefa celna, bez podatków) albo 185 € w krajowym sklepie online z płatnym zwrotem 18 €. Co realnie wyjdzie najtaniej, jeśli jeszcze ich nie mierzyłem?</p>
                   <a class="link-quiet" href="#install">Wypróbuj na swoich rzeczach</a>
                 </div>
                 <div>
@@ -197,7 +197,7 @@
                     <p class="drawer-label">Looks Right</p>
                     <button class="btn-close" type="button" data-drawer-close>Zamknij ×</button>
                   </div>
-                  <p class="drawer-reply"><strong>Omiń opcję za €160 z zagranicy — to najdroższa pułapka.</strong> Podatki nie są doliczone w koszyku: cło, VAT i opłata kurierska (€20–40) podnoszą koszt do <strong>€230–255</strong>, a odesłanie butów za granicę zaczyna się od €35+. Regionalny sklep za €185 ma sens tylko, gdy znasz dopasowanie (inaczej płacisz €18 za samą przymiarkę). <strong>Najpierw zadzwoń do sklepu</strong> — strona często pokazuje magazyn online; €220 z przymiarką na żywo jest najbezpieczniejsze.</p>
+                  <p class="drawer-reply"><strong>Omiń ofertę za 160 € z zagranicy — to pułapka, która wyjdzie najdrożej.</strong> Podatki nie są wliczone w cenę: cło, VAT i opłata firmy kurierskiej za odprawę celną (20–40 €) podnoszą całość do <strong>230–255 €</strong>, a odesłanie butów za granicę kosztuje 35 €+. Krajowy sklep online za 185 € ma sens tylko wtedy, gdy znasz już swój rozmiar (inaczej płacisz 18 € za samą przymiarkę). <strong>Najpierw zadzwoń do sklepu stacjonarnego</strong> — strona często pokazuje stan magazynu online, a nie półki w sklepie; 220 € z przymiarką to tutaj najbezpieczniejszy wybór.</p>
                 </div>
               </div>
             </div>
@@ -209,15 +209,15 @@
     <section class="spread-section">
       <div class="container spread-grid">
         <div class="spread-media">
-          <img src="../assets/photos/editorial-coat.jpg" width="900" height="1200" alt="Wełniany płaszcz camel z paskiem na czarnej dzianinie przy szarej kamiennej ścianie" loading="lazy" />
+          <img src="../assets/photos/editorial-coat.jpg" width="900" height="1200" alt="Wełniany płaszcz w odcieniu piaskowym z paskiem na czarnej dzianinie przy szarej kamiennej ścianie" loading="lazy" />
         </div>
         <div class="spread-copy">
           <h2 class="editorial-heading">szczere odpowiedzi</h2>
-          <p class="spread-text">Zwykły czat AI chwali większość linków, zgaduje „pewnie M” i patrzy tylko na cenę z metki. Looks Right porównuje do Twoich ulubionych ubrań, czyta składy i liczy dostawę, podatki oraz realny koszt zwrotu przed płatnością.</p>
+          <p class="spread-text">Zwykły czat AI chwali większość linków, zgaduje „pewnie M” i pomija ukryte koszty. Looks Right opiera się na wymiarach Twoich ulubionych ubrań, ocenia składy tkanin i od razu liczy dostawę, podatki oraz koszt zwrotu.</p>
           <ul class="statements">
             <li><strong>Darmowe, bez konta</strong> — działa w Gemini, Claude lub ChatGPT.</li>
             <li><strong>Prywatne</strong> — zdjęcia i wymiary zostają w Twoim czacie.</li>
-            <li><strong>Open source</strong> — bez reklam i linków afiliacyjnych.</li>
+            <li><strong>Otwarty kod źródłowy</strong> — bez reklam i linków afiliacyjnych.</li>
           </ul>
         </div>
       </div>
@@ -230,7 +230,7 @@
           <p>Działa w Twoim języku. Linki zawsze prowadzą do najnowszej stabilnej wersji.</p>
           <div class="starter-note">
             <p class="drawer-label">Pierwsza wiadomość na start</p>
-            <p class="starter-text" id="starter-msg">Pomóż mi krok po kroku zmierzyć moje ulubione dżinsy.</p>
+            <p class="starter-text" id="starter-msg">Od czego zaczniemy? Pokaż, w czym możesz mi pomóc.</p>
             <button class="btn-text" type="button" data-copy-target="starter-msg">Kopiuj</button>
           </div>
         </div>
@@ -252,7 +252,7 @@
               <li><span>Otwórz <strong>gemini.google.com → Menu → Customize → Skills → Create → Upload</strong> (starszą kopię najpierw usuń i odśwież stronę).</span></li>
               <li><span>W nowym czacie wpisz <strong>@</strong> i wybierz <strong>looks-right</strong>.</span></li>
             </ol>
-            <p class="install-note">Chcesz udostępnić? Wyślij link do tej strony — przycisk Share w Gemini obecnie psuje dostęp do plików skilla.</p>
+            <p class="install-note">Chcesz podzielić się tym skillem? Wyślij link do tej strony — przycisk Udostępnij w Gemini obecnie pomija pliki źródłowe skilla.</p>
             <details class="more-details">
               <summary>Gems i Google Drive +</summary>
               <p>Dla Gem rozpakuj plik, wklej treść SKILL.md do instrukcji i wgraj pliki 01–09 jako wiedzę. Aby odczytać notatkę z wymiarami z Dysku, włącz Google Workspace i wskaż @Google Drive wraz z dokładną nazwą pliku. <a href="https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.pl.md">Pełna instrukcja</a></p>
@@ -322,11 +322,11 @@
         </div>
       </div>
       <p class="footer-note">
-        Niezależne opracowanie na licencji Apache-2.0. Brak powiązań z wymienionymi markami, sklepami czy przewoźnikami; zawsze sprawdzaj aktualne ceny, rozmiary, podatki i zwroty na oficjalnych stronach. Zdjęcia Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.0
+        Niezależny skill informacyjny na licencji Apache-2.0. Brak powiązań z wymienionymi markami, sklepami ani firmami kurierskimi; zawsze sprawdzaj aktualne ceny, rozmiary, podatki i warunki zwrotu na oficjalnych stronach. Zdjęcia Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.0
       </p>
     </div>
   </footer>
 
-  <script src="../app.js?v=9" defer></script>
+  <script src="../app.js?v=10" defer></script>
 </body>
 </html>
