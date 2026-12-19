@@ -113,5 +113,5 @@
   "chatgpt_more_html": "Download <a href=\"https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip\">looks-right-gemini.zip</a>, unzip it, paste the body of SKILL.md into Instructions and attach files 01–09. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/INSTALL.md\">Full guide</a>",
   "cli_meta_html": "Works with Codex, Cursor, Antigravity, Gemini CLI and Claude Code. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/INSTALL.md\">Manual paths</a> · <a href=\"https://github.com/almightypumpkin/looks-right/releases/latest/download/SHA256SUMS.txt\">SHA256SUMS.txt</a>",
   "footer_links": ["GitHub", "Install guide", "Changelog", "Report a store change", "Apache-2.0"],
-  "footer_note": "Independent informational skill under Apache-2.0. Not affiliated with any listed brand, retailer or carrier; verify live prices, sizing, taxes and return terms on official pages. Photos via Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.0"
+  "footer_note": "Independent informational skill under Apache-2.0. Not affiliated with any listed brand, retailer or carrier; verify live prices, sizing, taxes and return terms on official pages. Photos via Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.1"
 }
