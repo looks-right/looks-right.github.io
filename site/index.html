@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Looks Right — Find clothes you’ll actually wear</title>
+  <meta name="description" content="A free AI skill for sizing, fabrics, outfits and true delivery costs — inside Gemini, Claude or ChatGPT." />
+  <link rel="canonical" href="https://looks-right.github.io/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Looks Right" />
+  <meta property="og:title" content="Looks Right — Find clothes you’ll actually wear" />
+  <meta property="og:description" content="A free sizing, fabric and wardrobe skill for Gemini, Claude and ChatGPT." />
+  <meta property="og:url" content="https://looks-right.github.io/" />
+  <meta property="og:image" content="https://looks-right.github.io/assets/og-image.png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Looks Right — Find clothes you’ll actually wear" />
+  <meta name="twitter:description" content="A free sizing, fabric and wardrobe skill for Gemini, Claude and ChatGPT." />
+  <meta name="twitter:image" content="https://looks-right.github.io/assets/og-image.png" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png" />
+  <meta name="theme-color" content="#FFFFFF" />
+
+  <link rel="stylesheet" href="styles.css?v=3" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-mark" src="assets/mark.svg" alt="Looks Right" width="34" height="34" />
+        <span>Looks Right</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#examples">Examples</a>
+        <a href="#install">Install</a>
+        <a href="https://github.com/almightypumpkin/looks-right">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-copy">
+          <h1>Find clothes you’ll actually wear.</h1>
+          <p class="hero-lead">A free AI skill for sizing, fabrics, outfits and true delivery costs — inside Gemini, Claude or ChatGPT.</p>
+          <div class="hero-actions">
+            <a class="btn-dark" href="#install">Add to your chat</a>
+            <a class="link-quiet" href="#examples">See examples</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/photos/hero.jpg" width="1600" height="900" alt="Row of minimalist neutral knitwear and cotton essentials on wooden hangers" />
+        </div>
+      </div>
+    </section>
+
+    <section class="tiles-section" id="examples">
+      <div class="container">
+        <div class="section-bar">
+          <h2 class="editorial-heading">what it helps with</h2>
+          <p class="section-hint">Select a card to preview an example</p>
+        </div>
+
+        <div class="tiles-grid">
+          <button class="tile-btn" type="button" data-drawer-target="panel-fit" aria-controls="panel-fit" aria-expanded="false">
+            <span class="tile-media">
+              <img src="assets/photos/tile-fit.jpg" width="720" height="900" alt="Folded indigo denim jeans stacked neatly in studio light" loading="lazy" />
+            </span>
+            <span class="tile-head">
+              <span class="tile-title">Fit check</span>
+              <span class="tile-state" aria-hidden="true"></span>
+            </span>
+            <span class="tile-desc">Compare flat measurements, not guesses.</span>
+          </button>
+
+          <button class="tile-btn" type="button" data-drawer-target="panel-fabric" aria-controls="panel-fabric" aria-expanded="false">
+            <span class="tile-media">
+              <img src="assets/photos/tile-fabric.jpg" width="720" height="900" alt="Stack of folded wool and ribbed cashmere sweaters in neutral tones" loading="lazy" />
+            </span>
+            <span class="tile-head">
+              <span class="tile-title">Fabric &amp; value</span>
+              <span class="tile-state" aria-hidden="true"></span>
+            </span>
+            <span class="tile-desc">Check blends, weave and wear before paying.</span>
+          </button>
+
+          <button class="tile-btn" type="button" data-drawer-target="panel-wardrobe" aria-controls="panel-wardrobe" aria-expanded="false">
+            <span class="tile-media">
+              <img src="assets/photos/tile-wardrobe.jpg" width="720" height="900" alt="Capsule selection of grey, cream, denim, navy and linen garments hanging against a pale wall" loading="lazy" />
+            </span>
+            <span class="tile-head">
+              <span class="tile-title">Own wardrobe</span>
+              <span class="tile-state" aria-hidden="true"></span>
+            </span>
+            <span class="tile-desc">Build outfits from photos of what you own.</span>
+          </button>
+
+          <button class="tile-btn" type="button" data-drawer-target="panel-cost" aria-controls="panel-cost" aria-expanded="false">
+            <span class="tile-media">
+              <img src="assets/photos/tile-shoes.jpg" width="720" height="900" alt="Pair of cognac brown leather penny loafers resting on a matte black wooden stool" loading="lazy" />
+            </span>
+            <span class="tile-head">
+              <span class="tile-title">Local &amp; total cost</span>
+              <span class="tile-state" aria-hidden="true"></span>
+            </span>
+            <span class="tile-desc">Store stock, shipping, duties and returns.</span>
+          </button>
+        </div>
+
+        <div class="example-drawer" id="example-drawer" hidden>
+          <div class="drawer-panel" id="panel-fit" hidden>
+            <div class="drawer-grid">
+              <div>
+                <p class="drawer-label">Fit check · You ask</p>
+                <p class="drawer-ask" id="prompt-fit">Help me measure my favourite trousers flat, then tell me which size fits closer across these two size charts.</p>
+                <button class="btn-text" type="button" data-copy-target="prompt-fit">Copy prompt</button>
+              </div>
+              <div>
+                <div class="drawer-reply-head">
+                  <p class="drawer-label">Looks Right</p>
+                  <button class="btn-close" type="button" data-drawer-close>Close ×</button>
+                </div>
+                <p class="drawer-reply"><strong>Take 31 in the relaxed wool pair</strong> — waist and thigh sit closest to your benchmark. Size 32 in the slim twill pair matches the waist, but runs 1.5 cm tighter in the thigh and 3 cm longer at the hem. Confirm whether the chart lists flat garment or body width before paying.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="drawer-panel" id="panel-fabric" hidden>
+            <div class="drawer-grid">
+              <div>
+                <p class="drawer-label">Fabric &amp; value · You ask</p>
+                <p class="drawer-ask" id="prompt-fabric">I’m comparing two winter coats around €280 that both say “wool blend” for a cold, damp commute. Which fabric holds up better?</p>
+                <button class="btn-text" type="button" data-copy-target="prompt-fabric">Copy prompt</button>
+              </div>
+              <div>
+                <div class="drawer-reply-head">
+                  <p class="drawer-label">Looks Right</p>
+                  <button class="btn-close" type="button" data-drawer-close>Close ×</button>
+                </div>
+                <p class="drawer-reply"><strong>Go with the double-face melton coat</strong> (80% wool / 20% polyamide, viscose lining) — denser weave, breathes over knitwear and resists pilling. <strong>Skip the brushed bouclé blend</strong> (45% wool / 55% polyester, unlined sleeves): softer on the rack, wears quickly at cuffs and pockets.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="drawer-panel" id="panel-wardrobe" hidden>
+            <div class="drawer-grid">
+              <div>
+                <p class="drawer-label">Own wardrobe · You ask</p>
+                <p class="drawer-ask" id="prompt-wardrobe">I’ll send photos of 10–12 pieces from my closet. Build three outfits for a cool, rainy three-day work trip — using only what I own.</p>
+                <button class="btn-text" type="button" data-copy-target="prompt-wardrobe">Copy prompt</button>
+              </div>
+              <div>
+                <div class="drawer-reply-head">
+                  <p class="drawer-label">Looks Right</p>
+                  <button class="btn-close" type="button" data-drawer-close>Close ×</button>
+                </div>
+                <p class="drawer-reply"><strong>No new piece needed.</strong> Day 1: charcoal wool trousers, off-white fine knit and belted coat. Day 2: dark straight jeans, pale-blue shirt and knit over shoulders. Day 3: olive chinos, grey tee and navy cardigan. A 1.5 cm hem on the trousers cleans up all three pairs of shoes.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="drawer-panel" id="panel-cost" hidden>
+            <div class="drawer-grid">
+              <div>
+                <p class="drawer-label">Local &amp; total cost · You ask</p>
+                <p class="drawer-ask" id="prompt-cost">Where can I try classic leather loafers in my size locally, and is ordering from a European online shop actually cheaper after shipping, duties and returns?</p>
+                <button class="btn-text" type="button" data-copy-target="prompt-cost">Copy prompt</button>
+              </div>
+              <div>
+                <div class="drawer-reply-head">
+                  <p class="drawer-label">Looks Right</p>
+                  <button class="btn-close" type="button" data-drawer-close>Close ×</button>
+                </div>
+                <p class="drawer-reply"><strong>Try locally first if you don’t know the last.</strong> The local boutique (€170, try before paying) beats the €130 forwarded EU order once shipping, import tax and costly cross-border returns are counted. Every stock note stays linked to an official store page.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="spread-section">
+      <div class="container spread-grid">
+        <div class="spread-media">
+          <img src="assets/photos/editorial-coat.jpg" width="900" height="1200" alt="Tailored belted camel wool coat layered over black knitwear against a grey stone wall" loading="lazy" />
+        </div>
+        <div class="spread-copy">
+          <h2 class="editorial-heading">straight answers</h2>
+          <p class="spread-text">Regular AI chats flatter most links, guess “probably M” and quote sticker prices. Looks Right compares garments you already love, reads fibre labels and counts shipping, taxes and real return friction before you pay.</p>
+          <ul class="statements">
+            <li><strong>Free, no account</strong> — works inside Gemini, Claude or ChatGPT.</li>
+            <li><strong>Private</strong> — your photos and measurements stay in your chat.</li>
+            <li><strong>Open source</strong> — with no ads or affiliate links.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="install-section" id="install">
+      <div class="container install-grid">
+        <div class="install-intro">
+          <h2 class="editorial-heading">add in two minutes</h2>
+          <p>Works in any language. Downloads always track the latest stable version.</p>
+        </div>
+
+        <div data-tabs="install">
+          <div class="tablist" role="tablist" aria-label="Choose your AI app">
+            <button class="tab-btn" type="button" role="tab" id="tab-gemini" aria-controls="panel-gemini" aria-selected="true">Gemini</button>
+            <button class="tab-btn" type="button" role="tab" id="tab-claude" aria-controls="panel-claude" aria-selected="false" tabindex="-1">Claude</button>
+            <button class="tab-btn" type="button" role="tab" id="tab-chatgpt" aria-controls="panel-chatgpt" aria-selected="false" tabindex="-1">ChatGPT</button>
+            <button class="tab-btn" type="button" role="tab" id="tab-cli" aria-controls="panel-cli" aria-selected="false" tabindex="-1">CLI</button>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-gemini" aria-labelledby="tab-gemini">
+            <div class="install-cta">
+              <a class="btn-dark" href="https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip">Download for Gemini</a>
+            </div>
+            <ol class="install-steps">
+              <li><span>Save the ZIP without unpacking it.</span></li>
+              <li><span>Open <strong>gemini.google.com → Menu → Customize → Skills → Create → Upload</strong> (delete any older copy and refresh first).</span></li>
+              <li><span>In a new chat, type <strong>@</strong> and choose <strong>looks-right</strong>.</span></li>
+            </ol>
+            <p class="install-note">Sharing with a friend? Send this page link — Gemini’s Share button currently breaks skill files.</p>
+            <details class="more-details">
+              <summary>Gems &amp; Google Drive +</summary>
+              <p>For a Gem, unzip the file, paste the body of SKILL.md into Instructions and upload files 01–09 as knowledge. To read a personal sizing note from Drive, enable Google Workspace under Connected Apps and mention @Google Drive followed by the filename. <a href="https://github.com/almightypumpkin/looks-right/blob/main/INSTALL.md">Full guide</a></p>
+            </details>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-claude" aria-labelledby="tab-claude" hidden>
+            <div class="install-cta">
+              <a class="btn-dark" href="https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip">Download looks-right.zip</a>
+            </div>
+            <ol class="install-steps">
+              <li><span>Download looks-right.zip and keep it zipped.</span></li>
+              <li><span>Open <strong>Plugins → Add → Upload plugin</strong> (or Customize → Skills → Upload a skill).</span></li>
+              <li><span>Turn on Web search for live stock and price checks.</span></li>
+            </ol>
+            <details class="more-details">
+              <summary>Using Claude Projects +</summary>
+              <p>Download <a href="https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip">looks-right-gemini.zip</a>, unzip it, paste the body of SKILL.md into Project Instructions and upload files 01–09 as Project knowledge. <a href="https://github.com/almightypumpkin/looks-right/blob/main/INSTALL.md">Full guide</a></p>
+            </details>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-chatgpt" aria-labelledby="tab-chatgpt" hidden>
+            <div class="install-cta">
+              <a class="btn-dark" href="https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right.zip">Download looks-right.zip</a>
+            </div>
+            <ol class="install-steps">
+              <li><span>Download looks-right.zip and keep it zipped.</span></li>
+              <li><span>Open <strong>Plugins → Skills → Add → Upload from your computer</strong>.</span></li>
+              <li><span>Start a new chat with web search active and paste a link or measurements.</span></li>
+            </ol>
+            <details class="more-details">
+              <summary>Using Custom GPTs or Projects +</summary>
+              <p>Download <a href="https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip">looks-right-gemini.zip</a>, unzip it, paste the body of SKILL.md into Instructions and attach files 01–09. <a href="https://github.com/almightypumpkin/looks-right/blob/main/INSTALL.md">Full guide</a></p>
+            </details>
+          </div>
+
+          <div class="tabpanel" role="tabpanel" id="panel-cli" aria-labelledby="tab-cli" hidden>
+            <div class="cmd-row">
+              <pre id="cmd-npx">npx skills add almightypumpkin/looks-right</pre>
+              <button class="btn-text" type="button" data-copy-target="cmd-npx">Copy</button>
+            </div>
+            <div class="cmd-row">
+              <pre id="cmd-cc">/plugin marketplace add almightypumpkin/looks-right
+/plugin install looks-right@looks-right</pre>
+              <button class="btn-text" type="button" data-copy-target="cmd-cc">Copy</button>
+            </div>
+            <p class="cmd-meta">Works with Codex, Cursor, Antigravity, Gemini CLI and Claude Code. <a href="https://github.com/almightypumpkin/looks-right/blob/main/INSTALL.md">Manual paths</a> · <a href="https://github.com/almightypumpkin/looks-right/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/mark.svg" alt="" width="24" height="24" />
+          <span>Looks Right</span>
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/almightypumpkin/looks-right">GitHub</a>
+          <a href="https://github.com/almightypumpkin/looks-right/blob/main/INSTALL.md">Install guide</a>
+          <a href="https://github.com/almightypumpkin/looks-right/blob/main/CHANGELOG.md">Changelog</a>
+          <a href="https://github.com/almightypumpkin/looks-right/issues/new/choose">Report a store change</a>
+          <a href="https://github.com/almightypumpkin/looks-right/blob/main/LICENSE">Apache-2.0</a>
+        </div>
+      </div>
+      <p class="footer-note">
+        Independent informational reference under Apache-2.0. Not affiliated with any listed brand, retailer or carrier; verify live prices, sizing, taxes and return terms on official pages. Photos via Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.0
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js?v=3" defer></script>
+</body>
+</html>

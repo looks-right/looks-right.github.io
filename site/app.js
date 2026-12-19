@@ -1,0 +1,155 @@
+/* Looks Right — Minimal progressive enhancement for example tiles, install tabs, and copy buttons. */
+(function () {
+  "use strict";
+
+  function initExampleDrawer() {
+    var drawer = document.getElementById("example-drawer");
+    if (!drawer) return;
+
+    var tilesGrid = document.querySelector(".tiles-grid");
+    var triggers = Array.prototype.slice.call(document.querySelectorAll("[data-drawer-target]"));
+    var panels = Array.prototype.slice.call(drawer.querySelectorAll(".drawer-panel"));
+    var closeButtons = Array.prototype.slice.call(drawer.querySelectorAll("[data-drawer-close]"));
+
+    function closeAll() {
+      drawer.hidden = true;
+      if (tilesGrid) tilesGrid.classList.remove("has-active");
+      triggers.forEach(function (btn) {
+        btn.setAttribute("aria-expanded", "false");
+      });
+      panels.forEach(function (panel) {
+        panel.hidden = true;
+      });
+    }
+
+    function openTarget(trigger) {
+      var targetId = trigger.getAttribute("data-drawer-target");
+      var wasOpen = trigger.getAttribute("aria-expanded") === "true";
+      if (wasOpen) {
+        closeAll();
+        return;
+      }
+
+      if (tilesGrid) tilesGrid.classList.add("has-active");
+      triggers.forEach(function (btn) {
+        btn.setAttribute("aria-expanded", btn === trigger ? "true" : "false");
+      });
+      panels.forEach(function (panel) {
+        panel.hidden = panel.id !== targetId;
+      });
+      drawer.hidden = false;
+    }
+
+    triggers.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        openTarget(btn);
+      });
+    });
+
+    closeButtons.forEach(function (btn) {
+      btn.addEventListener("click", closeAll);
+    });
+  }
+
+  function initTabs(group) {
+    var tabs = Array.prototype.slice.call(group.querySelectorAll('[role="tab"]'));
+    if (!tabs.length) return;
+
+    function activate(targetTab, focusTab) {
+      tabs.forEach(function (tab) {
+        var selected = tab === targetTab;
+        tab.setAttribute("aria-selected", selected ? "true" : "false");
+        tab.setAttribute("tabindex", selected ? "0" : "-1");
+        var panelId = tab.getAttribute("aria-controls");
+        var panel = panelId ? document.getElementById(panelId) : null;
+        if (panel) {
+          panel.hidden = !selected;
+        }
+      });
+      if (focusTab) {
+        targetTab.focus();
+      }
+    }
+
+    tabs.forEach(function (tab, index) {
+      tab.addEventListener("click", function () {
+        activate(tab, false);
+      });
+
+      tab.addEventListener("keydown", function (event) {
+        var nextIndex = null;
+        if (event.key === "ArrowRight") {
+          nextIndex = (index + 1) % tabs.length;
+        } else if (event.key === "ArrowLeft") {
+          nextIndex = (index - 1 + tabs.length) % tabs.length;
+        } else if (event.key === "Home") {
+          nextIndex = 0;
+        } else if (event.key === "End") {
+          nextIndex = tabs.length - 1;
+        }
+        if (nextIndex !== null) {
+          event.preventDefault();
+          activate(tabs[nextIndex], true);
+        }
+      });
+    });
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      try {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        if (ok) resolve();
+        else reject(new Error("Copy failed"));
+      } catch (err) {
+        reject(err);
+      }
+    });
+  }
+
+  function initCopyButtons() {
+    var buttons = Array.prototype.slice.call(document.querySelectorAll("[data-copy-target]"));
+    buttons.forEach(function (btn) {
+      var originalLabel = btn.textContent;
+      var timer = null;
+
+      btn.addEventListener("click", function () {
+        var selector = btn.getAttribute("data-copy-target");
+        var source = selector ? document.getElementById(selector) : null;
+        if (!source) return;
+        var text = source.textContent.trim();
+
+        copyText(text)
+          .then(function () {
+            btn.textContent = "Copied";
+            if (timer) window.clearTimeout(timer);
+            timer = window.setTimeout(function () {
+              btn.textContent = originalLabel;
+            }, 1600);
+          })
+          .catch(function () {
+            btn.textContent = "Select & copy";
+            if (timer) window.clearTimeout(timer);
+            timer = window.setTimeout(function () {
+              btn.textContent = originalLabel;
+            }, 1600);
+          });
+      });
+    });
+  }
+
+  initExampleDrawer();
+  document.querySelectorAll("[data-tabs]").forEach(initTabs);
+  initCopyButtons();
+})();
