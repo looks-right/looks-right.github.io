@@ -359,7 +359,8 @@ summary:focus-visible {
 /* Collapsible borderless preview drawer */
 
 .example-drawer {
-  margin-top: 32px;
+  grid-column: 1 / -1;
+  margin-top: 12px;
   border-top: 2px solid var(--ink);
   border-bottom: 1px solid var(--line);
   padding: 32px 0;
@@ -784,8 +785,50 @@ summary:focus-visible {
     gap: 24px 12px;
   }
 
+  .tiles-grid .tile-btn:nth-of-type(1) { order: 1; }
+  .tiles-grid .tile-btn:nth-of-type(2) { order: 2; }
+  .tiles-grid .tile-btn:nth-of-type(3) { order: 4; }
+  .tiles-grid .tile-btn:nth-of-type(4) { order: 5; }
+
+  .example-drawer {
+    order: 6;
+    margin-top: 4px;
+    margin-bottom: 4px;
+    padding: 22px 0;
+  }
+
+  .example-drawer[data-active-row="1"] { order: 3; }
+  .example-drawer[data-active-row="2"] { order: 6; }
+
   .spread-section {
-    padding: 56px 0;
+    padding: 48px 0;
+  }
+
+  .spread-grid {
+    gap: 22px;
+  }
+
+  .spread-media {
+    aspect-ratio: 16 / 10;
+  }
+
+  .spread-media img {
+    object-position: 50% 26%;
+  }
+
+  .spread-copy .editorial-heading {
+    margin-bottom: 12px;
+  }
+
+  .spread-text {
+    margin: 0 0 20px;
+    font-size: 14.5px;
+    line-height: 1.55;
+  }
+
+  .statements li {
+    padding: 11px 0;
+    font-size: 13.5px;
   }
 
   .install-section {

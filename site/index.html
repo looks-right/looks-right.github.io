@@ -26,7 +26,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="assets/icon-180.png" />
   <meta name="theme-color" content="#FFFFFF" />
 
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -70,7 +70,7 @@
         </div>
 
         <div class="tiles-grid">
-          <button class="tile-btn" type="button" data-drawer-target="panel-fit" aria-controls="panel-fit" aria-expanded="false">
+          <button class="tile-btn" type="button" data-row="1" data-drawer-target="panel-fit" aria-controls="panel-fit" aria-expanded="false">
             <span class="tile-media">
               <img src="assets/photos/tile-fit.jpg" width="720" height="900" alt="Folded indigo denim jeans stacked neatly in studio light" loading="lazy" />
             </span>
@@ -81,7 +81,7 @@
             <span class="tile-desc">Compare flat measurements, not guesses.</span>
           </button>
 
-          <button class="tile-btn" type="button" data-drawer-target="panel-fabric" aria-controls="panel-fabric" aria-expanded="false">
+          <button class="tile-btn" type="button" data-row="1" data-drawer-target="panel-fabric" aria-controls="panel-fabric" aria-expanded="false">
             <span class="tile-media">
               <img src="assets/photos/tile-fabric.jpg" width="720" height="900" alt="Stack of folded wool and ribbed cashmere sweaters in neutral tones" loading="lazy" />
             </span>
@@ -92,7 +92,7 @@
             <span class="tile-desc">Check blends, weave and wear before paying.</span>
           </button>
 
-          <button class="tile-btn" type="button" data-drawer-target="panel-wardrobe" aria-controls="panel-wardrobe" aria-expanded="false">
+          <button class="tile-btn" type="button" data-row="2" data-drawer-target="panel-wardrobe" aria-controls="panel-wardrobe" aria-expanded="false">
             <span class="tile-media">
               <img src="assets/photos/tile-wardrobe.jpg" width="720" height="900" alt="Capsule selection of grey, cream, denim, navy and linen garments hanging against a pale wall" loading="lazy" />
             </span>
@@ -103,7 +103,7 @@
             <span class="tile-desc">Build outfits from photos of what you own.</span>
           </button>
 
-          <button class="tile-btn" type="button" data-drawer-target="panel-cost" aria-controls="panel-cost" aria-expanded="false">
+          <button class="tile-btn" type="button" data-row="2" data-drawer-target="panel-cost" aria-controls="panel-cost" aria-expanded="false">
             <span class="tile-media">
               <img src="assets/photos/tile-shoes.jpg" width="720" height="900" alt="Pair of cognac brown leather penny loafers resting on a matte black wooden stool" loading="lazy" />
             </span>
@@ -113,73 +113,73 @@
             </span>
             <span class="tile-desc">Store stock, shipping, duties and returns.</span>
           </button>
-        </div>
 
-        <div class="example-drawer" id="example-drawer" hidden>
-          <div class="drawer-panel" id="panel-fit" hidden>
-            <div class="drawer-grid">
-              <div>
-                <p class="drawer-label">Fit check · You ask</p>
-                <p class="drawer-ask" id="prompt-fit">Help me measure my favourite trousers flat, then tell me which size fits closer across these two size charts.</p>
-                <button class="btn-text" type="button" data-copy-target="prompt-fit">Copy prompt</button>
-              </div>
-              <div>
-                <div class="drawer-reply-head">
-                  <p class="drawer-label">Looks Right</p>
-                  <button class="btn-close" type="button" data-drawer-close>Close ×</button>
+          <div class="example-drawer" id="example-drawer" hidden>
+            <div class="drawer-panel" id="panel-fit" hidden>
+              <div class="drawer-grid">
+                <div>
+                  <p class="drawer-label">Fit check · You ask</p>
+                  <p class="drawer-ask" id="prompt-fit">Help me measure my favourite trousers flat, then tell me which size fits closer across these two size charts.</p>
+                  <button class="btn-text" type="button" data-copy-target="prompt-fit">Copy prompt</button>
                 </div>
-                <p class="drawer-reply"><strong>Take 31 in the relaxed wool pair</strong> — waist and thigh sit closest to your benchmark. Size 32 in the slim twill pair matches the waist, but runs 1.5 cm tighter in the thigh and 3 cm longer at the hem. Confirm whether the chart lists flat garment or body width before paying.</p>
+                <div>
+                  <div class="drawer-reply-head">
+                    <p class="drawer-label">Looks Right</p>
+                    <button class="btn-close" type="button" data-drawer-close>Close ×</button>
+                  </div>
+                  <p class="drawer-reply"><strong>Take 31 in the relaxed wool pair</strong> — waist and thigh sit closest to your benchmark. Size 32 in the slim twill pair matches the waist, but runs 1.5 cm tighter in the thigh and 3 cm longer at the hem. Confirm whether the chart lists flat garment or body width before paying.</p>
+                </div>
               </div>
             </div>
-          </div>
 
-          <div class="drawer-panel" id="panel-fabric" hidden>
-            <div class="drawer-grid">
-              <div>
-                <p class="drawer-label">Fabric &amp; value · You ask</p>
-                <p class="drawer-ask" id="prompt-fabric">I’m comparing two winter coats around €280 that both say “wool blend” for a cold, damp commute. Which fabric holds up better?</p>
-                <button class="btn-text" type="button" data-copy-target="prompt-fabric">Copy prompt</button>
-              </div>
-              <div>
-                <div class="drawer-reply-head">
-                  <p class="drawer-label">Looks Right</p>
-                  <button class="btn-close" type="button" data-drawer-close>Close ×</button>
+            <div class="drawer-panel" id="panel-fabric" hidden>
+              <div class="drawer-grid">
+                <div>
+                  <p class="drawer-label">Fabric &amp; value · You ask</p>
+                  <p class="drawer-ask" id="prompt-fabric">I’m comparing two winter coats around €280 that both say “wool blend” for a cold, damp commute. Which fabric holds up better?</p>
+                  <button class="btn-text" type="button" data-copy-target="prompt-fabric">Copy prompt</button>
                 </div>
-                <p class="drawer-reply"><strong>Go with the double-face melton coat</strong> (80% wool / 20% polyamide, viscose lining) — denser weave, breathes over knitwear and resists pilling. <strong>Skip the brushed bouclé blend</strong> (45% wool / 55% polyester, unlined sleeves): softer on the rack, wears quickly at cuffs and pockets.</p>
+                <div>
+                  <div class="drawer-reply-head">
+                    <p class="drawer-label">Looks Right</p>
+                    <button class="btn-close" type="button" data-drawer-close>Close ×</button>
+                  </div>
+                  <p class="drawer-reply"><strong>Go with the double-face melton coat</strong> (80% wool / 20% polyamide, viscose lining) — denser weave, breathes over knitwear and resists pilling. <strong>Skip the brushed bouclé blend</strong> (45% wool / 55% polyester, unlined sleeves): softer on the rack, wears quickly at cuffs and pockets.</p>
+                </div>
               </div>
             </div>
-          </div>
 
-          <div class="drawer-panel" id="panel-wardrobe" hidden>
-            <div class="drawer-grid">
-              <div>
-                <p class="drawer-label">Own wardrobe · You ask</p>
-                <p class="drawer-ask" id="prompt-wardrobe">I’ll send photos of 10–12 pieces from my closet. Build three outfits for a cool, rainy three-day work trip — using only what I own.</p>
-                <button class="btn-text" type="button" data-copy-target="prompt-wardrobe">Copy prompt</button>
-              </div>
-              <div>
-                <div class="drawer-reply-head">
-                  <p class="drawer-label">Looks Right</p>
-                  <button class="btn-close" type="button" data-drawer-close>Close ×</button>
+            <div class="drawer-panel" id="panel-wardrobe" hidden>
+              <div class="drawer-grid">
+                <div>
+                  <p class="drawer-label">Own wardrobe · You ask</p>
+                  <p class="drawer-ask" id="prompt-wardrobe">I’ll send photos of 10–12 pieces from my closet. Build three outfits for a cool, rainy three-day work trip — using only what I own.</p>
+                  <button class="btn-text" type="button" data-copy-target="prompt-wardrobe">Copy prompt</button>
                 </div>
-                <p class="drawer-reply"><strong>No new piece needed.</strong> Day 1: charcoal wool trousers, off-white fine knit and belted coat. Day 2: dark straight jeans, pale-blue shirt and knit over shoulders. Day 3: olive chinos, grey tee and navy cardigan. A 1.5 cm hem on the trousers cleans up all three pairs of shoes.</p>
+                <div>
+                  <div class="drawer-reply-head">
+                    <p class="drawer-label">Looks Right</p>
+                    <button class="btn-close" type="button" data-drawer-close>Close ×</button>
+                  </div>
+                  <p class="drawer-reply"><strong>No new piece needed.</strong> Day 1: charcoal wool trousers, off-white fine knit and belted coat. Day 2: dark straight jeans, pale-blue shirt and knit over shoulders. Day 3: olive chinos, grey tee and navy cardigan. A 1.5 cm hem on the trousers cleans up all three pairs of shoes.</p>
+                </div>
               </div>
             </div>
-          </div>
 
-          <div class="drawer-panel" id="panel-cost" hidden>
-            <div class="drawer-grid">
-              <div>
-                <p class="drawer-label">Local &amp; total cost · You ask</p>
-                <p class="drawer-ask" id="prompt-cost">Where can I try classic leather loafers in my size locally, and is ordering from a European online shop actually cheaper after shipping, duties and returns?</p>
-                <button class="btn-text" type="button" data-copy-target="prompt-cost">Copy prompt</button>
-              </div>
-              <div>
-                <div class="drawer-reply-head">
-                  <p class="drawer-label">Looks Right</p>
-                  <button class="btn-close" type="button" data-drawer-close>Close ×</button>
+            <div class="drawer-panel" id="panel-cost" hidden>
+              <div class="drawer-grid">
+                <div>
+                  <p class="drawer-label">Local &amp; total cost · You ask</p>
+                  <p class="drawer-ask" id="prompt-cost">Where can I try classic leather loafers in my size locally, and is ordering from a European online shop actually cheaper after shipping, duties and returns?</p>
+                  <button class="btn-text" type="button" data-copy-target="prompt-cost">Copy prompt</button>
                 </div>
-                <p class="drawer-reply"><strong>Try locally first if you don’t know the last.</strong> The local boutique (€170, try before paying) beats the €130 forwarded EU order once shipping, import tax and costly cross-border returns are counted. Every stock note stays linked to an official store page.</p>
+                <div>
+                  <div class="drawer-reply-head">
+                    <p class="drawer-label">Looks Right</p>
+                    <button class="btn-close" type="button" data-drawer-close>Close ×</button>
+                  </div>
+                  <p class="drawer-reply"><strong>Try locally first if you don’t know the last.</strong> The local boutique (€170, try before paying) beats the €130 forwarded EU order once shipping, import tax and costly cross-border returns are counted. Every stock note stays linked to an official store page.</p>
+                </div>
               </div>
             </div>
           </div>
@@ -303,6 +303,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=3" defer></script>
+  <script src="app.js?v=4" defer></script>
 </body>
 </html>

@@ -13,6 +13,7 @@
 
     function closeAll() {
       drawer.hidden = true;
+      drawer.removeAttribute("data-active-row");
       if (tilesGrid) tilesGrid.classList.remove("has-active");
       triggers.forEach(function (btn) {
         btn.setAttribute("aria-expanded", "false");
@@ -30,6 +31,8 @@
         return;
       }
 
+      var row = trigger.getAttribute("data-row") || "2";
+      drawer.setAttribute("data-active-row", row);
       if (tilesGrid) tilesGrid.classList.add("has-active");
       triggers.forEach(function (btn) {
         btn.setAttribute("aria-expanded", btn === trigger ? "true" : "false");
@@ -38,6 +41,13 @@
         panel.hidden = panel.id !== targetId;
       });
       drawer.hidden = false;
+
+      if (window.innerWidth <= 760) {
+        var rect = drawer.getBoundingClientRect();
+        if (rect.bottom > window.innerHeight) {
+          drawer.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+      }
     }
 
     triggers.forEach(function (btn) {
