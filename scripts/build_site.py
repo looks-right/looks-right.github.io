@@ -51,11 +51,13 @@ def render_page(data: dict, all_langs: list[dict]) -> str:
         hreflangs.append(f'  <link rel="alternate" hreflang="{esc(item["lang"])}" href="{esc(page_url(item))}" />')
     hreflangs.append(f'  <link rel="alternate" hreflang="x-default" href="{esc(BASE_URL)}" />')
 
-    options = []
+    lang_links = []
     for item in all_langs:
-        sel = " selected" if item["lang"] == data["lang"] else ""
+        curr = ' aria-current="page"' if item["lang"] == data["lang"] else ""
         href = rel_target(data, item)
-        options.append(f'            <option value="{esc(href)}"{sel}>{esc(item["native_name"])}</option>')
+        lang_links.append(
+            f'            <li><a href="{esc(href)}" hreflang="{esc(item["lang"])}" lang="{esc(item["lang"])}"{curr}>{esc(item["native_name"])}</a></li>'
+        )
 
     tile_buttons = []
     drawer_panels = []
@@ -133,7 +135,7 @@ def render_page(data: dict, all_langs: list[dict]) -> str:
   <link rel="apple-touch-icon" sizes="180x180" href="{prefix}assets/icon-180.png" />
   <meta name="theme-color" content="#FFFFFF" />
 
-  <link rel="stylesheet" href="{prefix}styles.css?v=10" />
+  <link rel="stylesheet" href="{prefix}styles.css?v=11" />
 </head>
 <body data-copied="{esc(data["copied"])}" data-copy-fallback="{esc(data["copy_fallback"])}">
   <a class="skip-link" href="#main">{esc(data["skip"])}</a>
@@ -148,12 +150,14 @@ def render_page(data: dict, all_langs: list[dict]) -> str:
         <a href="#examples">{esc(data["nav_examples"])}</a>
         <a href="#install">{esc(data["nav_install"])}</a>
         <a class="nav-github" href="{esc(data["readme_url"])}">{esc(data["nav_github"])}</a>
-        <span class="lang-wrap">
-          <span class="lang-current" aria-hidden="true">{esc(data["code"])}</span>
-          <select class="lang-select" id="lang-select" aria-label="{esc(data["lang_label"])}">
-{chr(10).join(options)}
-          </select>
-        </span>
+        <details class="lang-menu" id="lang-menu">
+          <summary class="lang-toggle" aria-label="{esc(data["lang_label"])}">
+            <span class="lang-current">{esc(data["code"])}</span>
+          </summary>
+          <ul class="lang-list">
+{chr(10).join(lang_links)}
+          </ul>
+        </details>
       </nav>
     </div>
   </header>
@@ -305,7 +309,7 @@ def render_page(data: dict, all_langs: list[dict]) -> str:
     </div>
   </footer>
 
-  <script src="{prefix}app.js?v=10" defer></script>
+  <script src="{prefix}app.js?v=11" defer></script>
 </body>
 </html>
 """

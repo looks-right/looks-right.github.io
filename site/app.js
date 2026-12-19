@@ -162,11 +162,20 @@
   }
 
   function initLangSwitcher() {
-    var select = document.getElementById("lang-select");
-    if (!select) return;
-    select.addEventListener("change", function () {
-      if (select.value) {
-        window.location.href = select.value;
+    var menu = document.getElementById("lang-menu");
+    if (!menu) return;
+    var toggle = menu.querySelector(".lang-toggle");
+
+    document.addEventListener("click", function (event) {
+      if (menu.open && !menu.contains(event.target)) {
+        menu.open = false;
+      }
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && menu.open) {
+        menu.open = false;
+        if (toggle) toggle.focus();
       }
     });
   }

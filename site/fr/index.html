@@ -37,7 +37,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/icon-180.png" />
   <meta name="theme-color" content="#FFFFFF" />
 
-  <link rel="stylesheet" href="../styles.css?v=10" />
+  <link rel="stylesheet" href="../styles.css?v=11" />
 </head>
 <body data-copied="Copié" data-copy-fallback="Sélectionner et copier">
   <a class="skip-link" href="#main">Aller au contenu</a>
@@ -52,20 +52,22 @@
         <a href="#examples">Exemples</a>
         <a href="#install">Installer</a>
         <a class="nav-github" href="https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/README.fr.md">GitHub</a>
-        <span class="lang-wrap">
-          <span class="lang-current" aria-hidden="true">FR</span>
-          <select class="lang-select" id="lang-select" aria-label="Langue">
-            <option value="../de/">Deutsch</option>
-            <option value="../">English</option>
-            <option value="../es/">Español</option>
-            <option value="../fr/" selected>Français</option>
-            <option value="../it/">Italiano</option>
-            <option value="../pl/">Polski</option>
-            <option value="../sr/">Srpski</option>
-            <option value="../ru/">Русский</option>
-            <option value="../uk/">Українська</option>
-          </select>
-        </span>
+        <details class="lang-menu" id="lang-menu">
+          <summary class="lang-toggle" aria-label="Langue">
+            <span class="lang-current">FR</span>
+          </summary>
+          <ul class="lang-list">
+            <li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li>
+            <li><a href="../" hreflang="en" lang="en">English</a></li>
+            <li><a href="../es/" hreflang="es" lang="es">Español</a></li>
+            <li><a href="../fr/" hreflang="fr" lang="fr" aria-current="page">Français</a></li>
+            <li><a href="../it/" hreflang="it" lang="it">Italiano</a></li>
+            <li><a href="../pl/" hreflang="pl" lang="pl">Polski</a></li>
+            <li><a href="../sr/" hreflang="sr" lang="sr">Srpski</a></li>
+            <li><a href="../ru/" hreflang="ru" lang="ru">Русский</a></li>
+            <li><a href="../uk/" hreflang="uk" lang="uk">Українська</a></li>
+          </ul>
+        </details>
       </nav>
     </div>
   </header>
@@ -327,6 +329,6 @@
     </div>
   </footer>
 
-  <script src="../app.js?v=10" defer></script>
+  <script src="../app.js?v=11" defer></script>
 </body>
 </html>
