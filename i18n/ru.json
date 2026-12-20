@@ -139,5 +139,10 @@
     "Сообщить об ошибке",
     "Apache-2.0"
   ],
-  "footer_note": "Независимый справочный навык под лицензией Apache-2.0. Не связан с упомянутыми брендами, магазинами или службами доставки; всегда проверяйте актуальные цены, размеры, налоги и условия возврата на официальных страницах. Фото Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.1"
+  "footer_note": "Независимый справочный навык под лицензией Apache-2.0. Не связан с упомянутыми брендами, магазинами или службами доставки; всегда проверяйте актуальные цены, размеры, налоги и условия возврата на официальных страницах. Фото Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.1",
+  "beta_summary": "Бета",
+  "beta_note": "Тестовая сборка {version} — для проверки новых правок до стабильного релиза.",
+  "beta_gemini": "Gemini и чаты (ZIP)",
+  "beta_standard": "Claude, ChatGPT и CLI (ZIP)",
+  "beta_notes": "Что нового"
 }

@@ -910,6 +910,67 @@ summary:focus-visible {
   overflow-wrap: break-word;
 }
 
+.footer-beta {
+  margin-top: 10px;
+  font-size: 11.5px;
+  color: var(--subtle);
+}
+
+.footer-beta summary {
+  list-style: none;
+  cursor: pointer;
+  display: inline-block;
+  color: var(--subtle);
+  transition: color 0.15s ease;
+}
+
+.footer-beta summary::-webkit-details-marker {
+  display: none;
+}
+
+.footer-beta summary::after {
+  content: " +";
+}
+
+.footer-beta[open] summary::after {
+  content: " −";
+}
+
+.footer-beta summary:hover {
+  color: var(--muted);
+}
+
+.footer-beta-body {
+  margin-top: 10px;
+  padding-left: 12px;
+  border-left: 1px solid var(--line-soft);
+  max-width: 68ch;
+}
+
+.footer-beta-note {
+  margin: 0 0 8px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.footer-beta-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  font-size: 12px;
+}
+
+.footer-beta-links a {
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 1px;
+}
+
+.footer-beta-links a:hover {
+  border-bottom-color: var(--ink);
+}
+
 /* ---------- Responsive ---------- */
 
 @media (max-width: 960px) {

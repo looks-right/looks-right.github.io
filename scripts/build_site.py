@@ -9,6 +9,7 @@ import subprocess
 import tempfile
 
 BASE_URL = "https://looks-right.github.io/"
+BETA_VERSION = "1.0.2-beta.2"
 # Alphabetical order by ISO 639-1 language code (matches GitHub README)
 LANG_ORDER = ["de", "en", "es", "fr", "it", "pl", "ru", "sr", "uk"]
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
@@ -104,6 +105,22 @@ def render_page(data: dict, all_langs: list[dict]) -> str:
 
     tabs = data["tabs"]
     fl = data["footer_links"]
+    beta_html = ""
+    if BETA_VERSION:
+        bv = esc(BETA_VERSION)
+        beta_note = esc(data["beta_note"].format(version=BETA_VERSION))
+        beta_html = f"""
+      <details class="footer-beta">
+        <summary>{esc(data["beta_summary"])}</summary>
+        <div class="footer-beta-body">
+          <p class="footer-beta-note">{beta_note}</p>
+          <div class="footer-beta-links">
+            <a href="https://github.com/almightypumpkin/looks-right/releases/download/v{bv}/looks-right-gemini-v{bv}.zip">{esc(data["beta_gemini"])}</a>
+            <a href="https://github.com/almightypumpkin/looks-right/releases/download/v{bv}/looks-right-v{bv}.zip">{esc(data["beta_standard"])}</a>
+            <a href="https://github.com/almightypumpkin/looks-right/releases/tag/v{bv}">{esc(data["beta_notes"])}</a>
+          </div>
+        </div>
+      </details>"""
 
     return f"""<!doctype html>
 <html lang="{esc(data["lang"])}">
@@ -135,7 +152,7 @@ def render_page(data: dict, all_langs: list[dict]) -> str:
   <link rel="apple-touch-icon" sizes="180x180" href="{prefix}assets/icon-180.png" />
   <meta name="theme-color" content="#FFFFFF" />
 
-  <link rel="stylesheet" href="{prefix}styles.css?v=13" />
+  <link rel="stylesheet" href="{prefix}styles.css?v=14" />
 </head>
 <body data-copied="{esc(data["copied"])}" data-copy-fallback="{esc(data["copy_fallback"])}">
   <a class="skip-link" href="#main">{esc(data["skip"])}</a>
@@ -310,11 +327,11 @@ def render_page(data: dict, all_langs: list[dict]) -> str:
       </div>
       <p class="footer-note">
         {esc(data["footer_note"])}
-      </p>
+      </p>{beta_html}
     </div>
   </footer>
 
-  <script src="{prefix}app.js?v=13" defer></script>
+  <script src="{prefix}app.js?v=14" defer></script>
 </body>
 </html>
 """

@@ -139,5 +139,10 @@
     "Segnala un cambio",
     "Apache-2.0"
   ],
-  "footer_note": "Skill informativa indipendente con licenza Apache-2.0. Non affiliata ad alcun marchio, negozio o corriere citato; verifica sempre prezzi, taglie, tasse e resi sulle pagine ufficiali. Foto Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.1"
+  "footer_note": "Skill informativa indipendente con licenza Apache-2.0. Non affiliata ad alcun marchio, negozio o corriere citato; verifica sempre prezzi, taglie, tasse e resi sulle pagine ufficiali. Foto Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.1",
+  "beta_summary": "Beta",
+  "beta_note": "Versione di prova {version} — per testare le novità prima del rilascio stabile.",
+  "beta_gemini": "Gemini e chat (ZIP)",
+  "beta_standard": "Claude, ChatGPT e CLI (ZIP)",
+  "beta_notes": "Novità"
 }
