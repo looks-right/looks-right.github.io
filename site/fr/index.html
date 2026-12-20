@@ -37,7 +37,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/icon-180.png" />
   <meta name="theme-color" content="#FFFFFF" />
 
-  <link rel="stylesheet" href="../styles.css?v=11" />
+  <link rel="stylesheet" href="../styles.css?v=12" />
 </head>
 <body data-copied="Copié" data-copy-fallback="Sélectionner et copier">
   <a class="skip-link" href="#main">Aller au contenu</a>
@@ -230,9 +230,13 @@
         <div class="install-intro">
           <h2 class="editorial-heading">prêt en deux minutes</h2>
           <p>Fonctionne dans votre langue. Les liens pointent toujours vers la dernière version stable.</p>
-          <div class="starter-note">
-            <p class="drawer-label">Premier message à essayer</p>
-            <p class="starter-text" id="starter-msg">Par où commencer ? Montrez-moi ce que vous pouvez faire pour moi.</p>
+          <div class="starter-note" id="starter-note" aria-live="polite">
+            <p class="drawer-label">Premier message · <span class="starter-platform" id="starter-platform">Gemini</span></p>
+            <p class="starter-hint" data-starter-hint="gemini">Tapez d’abord <strong>@</strong>, choisissez <strong>looks-right</strong> puis collez :</p>
+            <p class="starter-hint" data-starter-hint="claude" hidden>Collez dans un nouveau chat — le skill s’active automatiquement :</p>
+            <p class="starter-hint" data-starter-hint="chatgpt" hidden>Collez dans un nouveau chat — le skill s’active automatiquement :</p>
+            <p class="starter-hint" data-starter-hint="cli" hidden>Collez dans une session (avec <code>$looks-right</code> dans Codex ou <code>/looks-right</code> dans Claude Code) :</p>
+            <p class="starter-text" id="starter-msg">Utilisez Looks Right pour m’aider à choisir vêtements et chaussures — montrez-moi par où commencer.</p>
             <button class="btn-text" type="button" data-copy-target="starter-msg">Copier</button>
           </div>
         </div>
@@ -329,6 +333,6 @@
     </div>
   </footer>
 
-  <script src="../app.js?v=11" defer></script>
+  <script src="../app.js?v=12" defer></script>
 </body>
 </html>

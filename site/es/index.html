@@ -37,7 +37,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/icon-180.png" />
   <meta name="theme-color" content="#FFFFFF" />
 
-  <link rel="stylesheet" href="../styles.css?v=11" />
+  <link rel="stylesheet" href="../styles.css?v=12" />
 </head>
 <body data-copied="Copiado" data-copy-fallback="Selecciona y copia">
   <a class="skip-link" href="#main">Ir al contenido</a>
@@ -230,9 +230,13 @@
         <div class="install-intro">
           <h2 class="editorial-heading">listo en dos minutos</h2>
           <p>Funciona en tu idioma. Las descargas apuntan siempre a la última versión estable.</p>
-          <div class="starter-note">
-            <p class="drawer-label">Primer mensaje para probar</p>
-            <p class="starter-text" id="starter-msg">¿Por dónde empezamos? Muéstrame en qué puedes ayudarme.</p>
+          <div class="starter-note" id="starter-note" aria-live="polite">
+            <p class="drawer-label">Primer mensaje · <span class="starter-platform" id="starter-platform">Gemini</span></p>
+            <p class="starter-hint" data-starter-hint="gemini">Escribe primero <strong>@</strong>, elige <strong>looks-right</strong> y pega:</p>
+            <p class="starter-hint" data-starter-hint="claude" hidden>Pégalo en un chat nuevo — el skill se activa solo:</p>
+            <p class="starter-hint" data-starter-hint="chatgpt" hidden>Pégalo en un chat nuevo — el skill se activa solo:</p>
+            <p class="starter-hint" data-starter-hint="cli" hidden>Pégalo en la sesión (en Codex añade <code>$looks-right</code>; en Claude Code, <code>/looks-right</code>):</p>
+            <p class="starter-text" id="starter-msg">Usa Looks Right para ayudarme a elegir ropa y calzado — muéstrame por dónde empezar.</p>
             <button class="btn-text" type="button" data-copy-target="starter-msg">Copiar</button>
           </div>
         </div>
@@ -329,6 +333,6 @@
     </div>
   </footer>
 
-  <script src="../app.js?v=11" defer></script>
+  <script src="../app.js?v=12" defer></script>
 </body>
 </html>

@@ -135,7 +135,7 @@ def render_page(data: dict, all_langs: list[dict]) -> str:
   <link rel="apple-touch-icon" sizes="180x180" href="{prefix}assets/icon-180.png" />
   <meta name="theme-color" content="#FFFFFF" />
 
-  <link rel="stylesheet" href="{prefix}styles.css?v=11" />
+  <link rel="stylesheet" href="{prefix}styles.css?v=12" />
 </head>
 <body data-copied="{esc(data["copied"])}" data-copy-fallback="{esc(data["copy_fallback"])}">
   <a class="skip-link" href="#main">{esc(data["skip"])}</a>
@@ -216,8 +216,12 @@ def render_page(data: dict, all_langs: list[dict]) -> str:
         <div class="install-intro">
           <h2 class="editorial-heading">{esc(data["install_heading"])}</h2>
           <p>{esc(data["install_lead"])}</p>
-          <div class="starter-note">
-            <p class="drawer-label">{esc(data["starter_label"])}</p>
+          <div class="starter-note" id="starter-note" aria-live="polite">
+            <p class="drawer-label">{esc(data["starter_label"])} · <span class="starter-platform" id="starter-platform">{esc(tabs[0])}</span></p>
+            <p class="starter-hint" data-starter-hint="gemini">{data["starter_hints"]["gemini"]}</p>
+            <p class="starter-hint" data-starter-hint="claude" hidden>{data["starter_hints"]["claude"]}</p>
+            <p class="starter-hint" data-starter-hint="chatgpt" hidden>{data["starter_hints"]["chatgpt"]}</p>
+            <p class="starter-hint" data-starter-hint="cli" hidden>{data["starter_hints"]["cli"]}</p>
             <p class="starter-text" id="starter-msg">{esc(data["starter_text"])}</p>
             <button class="btn-text" type="button" data-copy-target="starter-msg">{esc(data["copy"])}</button>
           </div>
@@ -309,7 +313,7 @@ def render_page(data: dict, all_langs: list[dict]) -> str:
     </div>
   </footer>
 
-  <script src="{prefix}app.js?v=11" defer></script>
+  <script src="{prefix}app.js?v=12" defer></script>
 </body>
 </html>
 """

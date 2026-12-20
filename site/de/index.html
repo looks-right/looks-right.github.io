@@ -37,7 +37,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/icon-180.png" />
   <meta name="theme-color" content="#FFFFFF" />
 
-  <link rel="stylesheet" href="../styles.css?v=11" />
+  <link rel="stylesheet" href="../styles.css?v=12" />
 </head>
 <body data-copied="Kopiert" data-copy-fallback="Markieren &amp; kopieren">
   <a class="skip-link" href="#main">Zum Inhalt springen</a>
@@ -230,9 +230,13 @@
         <div class="install-intro">
           <h2 class="editorial-heading">in zwei minuten startklar</h2>
           <p>Funktioniert in jeder Sprache. Downloads verweisen immer auf die aktuelle stabile Version.</p>
-          <div class="starter-note">
-            <p class="drawer-label">Erste Nachricht zum Start</p>
-            <p class="starter-text" id="starter-msg">Wo fangen wir an? Zeig mir, wobei du mir helfen kannst.</p>
+          <div class="starter-note" id="starter-note" aria-live="polite">
+            <p class="drawer-label">Erste Nachricht · <span class="starter-platform" id="starter-platform">Gemini</span></p>
+            <p class="starter-hint" data-starter-hint="gemini">Tippe zuerst <strong>@</strong>, wähle <strong>looks-right</strong> und füge ein:</p>
+            <p class="starter-hint" data-starter-hint="claude" hidden>In einen neuen Chat einfügen — der Skill startet automatisch:</p>
+            <p class="starter-hint" data-starter-hint="chatgpt" hidden>In einen neuen Chat einfügen — der Skill startet automatisch:</p>
+            <p class="starter-hint" data-starter-hint="cli" hidden>In der Sitzung einfügen (in Codex mit <code>$looks-right</code>, in Claude Code mit <code>/looks-right</code>):</p>
+            <p class="starter-text" id="starter-msg">Nutze Looks Right, um mir bei Kleidung und Schuhen zu helfen — zeig mir, wo wir anfangen können.</p>
             <button class="btn-text" type="button" data-copy-target="starter-msg">Kopieren</button>
           </div>
         </div>
@@ -329,6 +333,6 @@
     </div>
   </footer>
 
-  <script src="../app.js?v=11" defer></script>
+  <script src="../app.js?v=12" defer></script>
 </body>
 </html>

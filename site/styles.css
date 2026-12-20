@@ -645,12 +645,71 @@ summary:focus-visible {
   padding-top: 20px;
   border-top: 1px solid var(--line-soft);
   max-width: 30ch;
+  transition: border-top-color 0.32s ease;
+}
+
+.starter-note.is-pulse {
+  border-top-color: var(--ink);
 }
 
 .install-intro .starter-note .drawer-label {
   margin: 0 0 8px;
   font-size: 11px;
   color: var(--subtle);
+}
+
+.starter-platform {
+  color: var(--ink);
+}
+
+.install-intro .starter-note .starter-hint {
+  margin: 0 0 8px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.starter-hint[hidden] {
+  display: none;
+}
+
+.starter-hint strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.starter-hint code {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+@keyframes starterShift {
+  from {
+    opacity: 0.25;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.starter-note.is-pulse .starter-platform,
+.starter-note.is-pulse .starter-hint:not([hidden]) {
+  animation: starterShift 0.18s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .starter-note {
+    transition: none;
+  }
+
+  .starter-note.is-pulse .starter-platform,
+  .starter-note.is-pulse .starter-hint:not([hidden]) {
+    animation: none;
+  }
 }
 
 .install-intro .starter-note .starter-text {

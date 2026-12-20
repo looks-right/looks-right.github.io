@@ -64,6 +64,29 @@
   function initTabs(group) {
     var tabs = Array.prototype.slice.call(group.querySelectorAll('[role="tab"]'));
     if (!tabs.length) return;
+    var isInstallTabs = group.getAttribute("data-tabs") === "install";
+    var pulseTimer = null;
+
+    function syncStarter(targetTab) {
+      if (!isInstallTabs) return;
+      var note = document.getElementById("starter-note");
+      var platformEl = document.getElementById("starter-platform");
+      if (!note || !platformEl) return;
+
+      var key = targetTab.id.replace(/^tab-/, "");
+      platformEl.textContent = targetTab.textContent.trim();
+      Array.prototype.slice.call(note.querySelectorAll("[data-starter-hint]")).forEach(function (hint) {
+        hint.hidden = hint.getAttribute("data-starter-hint") !== key;
+      });
+
+      note.classList.remove("is-pulse");
+      void note.offsetWidth;
+      note.classList.add("is-pulse");
+      if (pulseTimer) window.clearTimeout(pulseTimer);
+      pulseTimer = window.setTimeout(function () {
+        note.classList.remove("is-pulse");
+      }, 320);
+    }
 
     function activate(targetTab, focusTab) {
       tabs.forEach(function (tab) {
@@ -76,6 +99,7 @@
           panel.hidden = !selected;
         }
       });
+      syncStarter(targetTab);
       if (focusTab) {
         targetTab.focus();
       }

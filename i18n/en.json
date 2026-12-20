@@ -74,18 +74,38 @@
   "spread_heading": "straight answers",
   "spread_text": "Regular AI chats flatter most links, guess “probably M” and ignore hidden costs. Looks Right uses measurements from clothes you already love, reads fabric compositions and factors in shipping, taxes and return costs before you buy.",
   "statements": [
-    { "strong": "Free, no account", "rest": "— works inside Gemini, Claude or ChatGPT." },
-    { "strong": "Private", "rest": "— your photos and measurements stay in your chat." },
-    { "strong": "Open source", "rest": "— with no ads or affiliate links." }
+    {
+      "strong": "Free, no account",
+      "rest": "— works inside Gemini, Claude or ChatGPT."
+    },
+    {
+      "strong": "Private",
+      "rest": "— your photos and measurements stay in your chat."
+    },
+    {
+      "strong": "Open source",
+      "rest": "— with no ads or affiliate links."
+    }
   ],
   "install_heading": "add in two minutes",
   "install_lead": "Works in any language. Downloads always track the latest stable version.",
-  "starter_label": "First message to try",
-  "starter_text": "Where should we start? Show me what you can help with.",
+  "starter_label": "First message",
+  "starter_hints": {
+    "gemini": "Type <strong>@</strong> and pick <strong>looks-right</strong> first, then paste:",
+    "claude": "Paste into a new chat — the skill activates automatically:",
+    "chatgpt": "Paste into a new chat — the skill activates automatically:",
+    "cli": "Paste in a session (prefix with <code>$looks-right</code> in Codex or <code>/looks-right</code> in Claude Code):"
+  },
+  "starter_text": "Use Looks Right to help me choose clothes and shoes — show me where we can start.",
   "copy": "Copy",
   "copied": "Copied",
   "copy_fallback": "Select & copy",
-  "tabs": ["Gemini", "Claude", "ChatGPT", "CLI"],
+  "tabs": [
+    "Gemini",
+    "Claude",
+    "ChatGPT",
+    "CLI"
+  ],
   "gemini_btn": "Download for Gemini",
   "gemini_steps": [
     "Save the ZIP without unpacking it.",
@@ -112,6 +132,12 @@
   "chatgpt_more_summary": "Using Custom GPTs or Projects +",
   "chatgpt_more_html": "Download <a href=\"https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip\">looks-right-gemini.zip</a>, unzip it, paste the body of SKILL.md into Instructions and attach files 01–09. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/INSTALL.md\">Full guide</a>",
   "cli_meta_html": "Works with Codex, Cursor, Antigravity, Gemini CLI and Claude Code. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/INSTALL.md\">Manual paths</a> · <a href=\"https://github.com/almightypumpkin/looks-right/releases/latest/download/SHA256SUMS.txt\">SHA256SUMS.txt</a>",
-  "footer_links": ["GitHub", "Install guide", "Changelog", "Report a store change", "Apache-2.0"],
+  "footer_links": [
+    "GitHub",
+    "Install guide",
+    "Changelog",
+    "Report a store change",
+    "Apache-2.0"
+  ],
   "footer_note": "Independent informational skill under Apache-2.0. Not affiliated with any listed brand, retailer or carrier; verify live prices, sizing, taxes and return terms on official pages. Photos via Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.1"
 }

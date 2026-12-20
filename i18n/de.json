@@ -74,18 +74,38 @@
   "spread_heading": "ehrliche antworten",
   "spread_text": "Normale KI-Chats loben fast jeden Link, raten „vermutlich M“ und blenden Nebenkosten aus. Looks Right nutzt Maße deiner Lieblingsteile, bewertet Materialangaben und rechnet Versand, Abgaben und Rücksendekosten vor dem Kauf mit ein.",
   "statements": [
-    { "strong": "Kostenlos, ohne Konto", "rest": "— läuft direkt in Gemini, Claude oder ChatGPT." },
-    { "strong": "Privat", "rest": "— Fotos und Maße bleiben in deinem Chat." },
-    { "strong": "Open Source", "rest": "— ohne Werbung oder Affiliate-Links." }
+    {
+      "strong": "Kostenlos, ohne Konto",
+      "rest": "— läuft direkt in Gemini, Claude oder ChatGPT."
+    },
+    {
+      "strong": "Privat",
+      "rest": "— Fotos und Maße bleiben in deinem Chat."
+    },
+    {
+      "strong": "Open Source",
+      "rest": "— ohne Werbung oder Affiliate-Links."
+    }
   ],
   "install_heading": "in zwei minuten startklar",
   "install_lead": "Funktioniert in jeder Sprache. Downloads verweisen immer auf die aktuelle stabile Version.",
-  "starter_label": "Erste Nachricht zum Start",
-  "starter_text": "Wo fangen wir an? Zeig mir, wobei du mir helfen kannst.",
+  "starter_label": "Erste Nachricht",
+  "starter_hints": {
+    "gemini": "Tippe zuerst <strong>@</strong>, wähle <strong>looks-right</strong> und füge ein:",
+    "claude": "In einen neuen Chat einfügen — der Skill startet automatisch:",
+    "chatgpt": "In einen neuen Chat einfügen — der Skill startet automatisch:",
+    "cli": "In der Sitzung einfügen (in Codex mit <code>$looks-right</code>, in Claude Code mit <code>/looks-right</code>):"
+  },
+  "starter_text": "Nutze Looks Right, um mir bei Kleidung und Schuhen zu helfen — zeig mir, wo wir anfangen können.",
   "copy": "Kopieren",
   "copied": "Kopiert",
   "copy_fallback": "Markieren & kopieren",
-  "tabs": ["Gemini", "Claude", "ChatGPT", "CLI"],
+  "tabs": [
+    "Gemini",
+    "Claude",
+    "ChatGPT",
+    "CLI"
+  ],
   "gemini_btn": "Für Gemini laden",
   "gemini_steps": [
     "Die ZIP-Datei speichern, ohne sie zu entpacken.",
@@ -112,6 +132,12 @@
   "chatgpt_more_summary": "Mit Custom GPTs oder Projects +",
   "chatgpt_more_html": "<a href=\"https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip\">looks-right-gemini.zip</a> laden, entpacken, SKILL.md einfügen und die Dateien 01–09 anhängen. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.de.md\">Komplette Anleitung</a>",
   "cli_meta_html": "Für Codex, Cursor, Antigravity, Gemini CLI und Claude Code. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.de.md\">Manuelle Pfade</a> · <a href=\"https://github.com/almightypumpkin/looks-right/releases/latest/download/SHA256SUMS.txt\">SHA256SUMS.txt</a>",
-  "footer_links": ["GitHub", "Installation", "Changelog", "Änderung melden", "Apache-2.0"],
+  "footer_links": [
+    "GitHub",
+    "Installation",
+    "Changelog",
+    "Änderung melden",
+    "Apache-2.0"
+  ],
   "footer_note": "Unabhängiger Informations-Skill unter Apache-2.0. Keine Verbindung zu genannten Marken, Händlern oder Versanddienstleistern; bitte aktuelle Preise, Größen, Steuern und Rückgaberegeln direkt auf offiziellen Seiten prüfen. Fotos via Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.1"
 }

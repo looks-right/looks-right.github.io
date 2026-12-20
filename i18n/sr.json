@@ -74,18 +74,38 @@
   "spread_heading": "iskreni odgovori",
   "spread_text": "Običan AI čet hvali većinu linkova, nagađa „verovatno M“ i zanemaruje skrivene troškove. Looks Right polazi od mera stvari koje već voliš, čita sastav materijala i odmah računa dostavu, carinu i trošak povrata.",
   "statements": [
-    { "strong": "Besplatno, bez naloga", "rest": "— radi u Gemini, Claude ili ChatGPT." },
-    { "strong": "Privatno", "rest": "— tvoje slike i mere ostaju u tvom četu." },
-    { "strong": "Otvoren izvorni kod", "rest": "— bez reklama i partnerskih linkova." }
+    {
+      "strong": "Besplatno, bez naloga",
+      "rest": "— radi u Gemini, Claude ili ChatGPT."
+    },
+    {
+      "strong": "Privatno",
+      "rest": "— tvoje slike i mere ostaju u tvom četu."
+    },
+    {
+      "strong": "Otvoren izvorni kod",
+      "rest": "— bez reklama i partnerskih linkova."
+    }
   ],
   "install_heading": "dodaj za dva minuta",
   "install_lead": "Radi na svakom jeziku. Preuzimanja uvek prate najnoviju stabilnu verziju.",
-  "starter_label": "Prva poruka za početak",
-  "starter_text": "Odakle da počnemo? Pokaži mi u čemu sve možeš da mi pomogneš.",
+  "starter_label": "Prva poruka",
+  "starter_hints": {
+    "gemini": "Prvo ukucaj <strong>@</strong>, izaberi <strong>looks-right</strong> i nalepi:",
+    "claude": "Nalepi u novi čet — skill se sam uključuje:",
+    "chatgpt": "Nalepi u novi čet — skill se sam uključuje:",
+    "cli": "Nalepi u sesiju (u Codex-u možeš dodati <code>$looks-right</code>, u Claude Code-u <code>/looks-right</code>):"
+  },
+  "starter_text": "Koristi Looks Right da mi pomogneš oko izbora odeće i obuće — pokaži mi odakle da počnemo.",
   "copy": "Kopiraj",
   "copied": "Kopirano",
   "copy_fallback": "Izaberi i kopiraj",
-  "tabs": ["Gemini", "Claude", "ChatGPT", "CLI"],
+  "tabs": [
+    "Gemini",
+    "Claude",
+    "ChatGPT",
+    "CLI"
+  ],
   "gemini_btn": "Preuzmi za Gemini",
   "gemini_steps": [
     "Sačuvaj ZIP bez raspakivanja.",
@@ -112,6 +132,12 @@
   "chatgpt_more_summary": "Preko Custom GPT ili Projects +",
   "chatgpt_more_html": "Preuzmi <a href=\"https://github.com/almightypumpkin/looks-right/releases/latest/download/looks-right-gemini.zip\">looks-right-gemini.zip</a>, raspakuj ga, nalepi SKILL.md u instrukcije i priloži fajlove 01–09. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.sr.md\">Detaljno uputstvo</a>",
   "cli_meta_html": "Radi sa Codex, Cursor, Antigravity, Gemini CLI i Claude Code. <a href=\"https://github.com/almightypumpkin/looks-right/blob/main/docs/i18n/INSTALL.sr.md\">Ručne putanje</a> · <a href=\"https://github.com/almightypumpkin/looks-right/releases/latest/download/SHA256SUMS.txt\">SHA256SUMS.txt</a>",
-  "footer_links": ["GitHub", "Instalacija", "Promene", "Prijavi izmenu radnje", "Apache-2.0"],
+  "footer_links": [
+    "GitHub",
+    "Instalacija",
+    "Promene",
+    "Prijavi izmenu radnje",
+    "Apache-2.0"
+  ],
   "footer_note": "Nezavisan informativni skill pod Apache-2.0 licencom. Nije povezan ni sa jednim navedenim brendom, prodavnicom ili kurirskom službom; uvek proveri aktuelne cene, veličine, dažbine i uslove povrata na zvaničnim stranicama. Foto Unsplash: Priscilla Du Preez, TuanAnh Blue, Tijana Drndarski, Crew, Husien Bisky, Bundo Kim. · v1.0.1"
 }

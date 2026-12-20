@@ -37,7 +37,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="../assets/icon-180.png" />
   <meta name="theme-color" content="#FFFFFF" />
 
-  <link rel="stylesheet" href="../styles.css?v=11" />
+  <link rel="stylesheet" href="../styles.css?v=12" />
 </head>
 <body data-copied="Skopiowano" data-copy-fallback="Zaznacz i skopiuj">
   <a class="skip-link" href="#main">Przejdź do treści</a>
@@ -230,9 +230,13 @@
         <div class="install-intro">
           <h2 class="editorial-heading">gotowe w dwie minuty</h2>
           <p>Działa w Twoim języku. Linki zawsze prowadzą do najnowszej stabilnej wersji.</p>
-          <div class="starter-note">
-            <p class="drawer-label">Pierwsza wiadomość na start</p>
-            <p class="starter-text" id="starter-msg">Od czego zaczniemy? Pokaż, w czym możesz mi pomóc.</p>
+          <div class="starter-note" id="starter-note" aria-live="polite">
+            <p class="drawer-label">Pierwsza wiadomość · <span class="starter-platform" id="starter-platform">Gemini</span></p>
+            <p class="starter-hint" data-starter-hint="gemini">Najpierw wpisz <strong>@</strong>, wybierz <strong>looks-right</strong> i wklej:</p>
+            <p class="starter-hint" data-starter-hint="claude" hidden>Wklej w nowym czacie — skill włączy się automatycznie:</p>
+            <p class="starter-hint" data-starter-hint="chatgpt" hidden>Wklej w nowym czacie — skill włączy się automatycznie:</p>
+            <p class="starter-hint" data-starter-hint="cli" hidden>Wklej w sesji (w Codex możesz dodać <code>$looks-right</code>, a w Claude Code <code>/looks-right</code>):</p>
+            <p class="starter-text" id="starter-msg">Użyj skilla Looks Right, aby pomóc mi dobrać ubrania i buty — pokaż, od czego zaczniemy.</p>
             <button class="btn-text" type="button" data-copy-target="starter-msg">Kopiuj</button>
           </div>
         </div>
@@ -329,6 +333,6 @@
     </div>
   </footer>
 
-  <script src="../app.js?v=11" defer></script>
+  <script src="../app.js?v=12" defer></script>
 </body>
 </html>
