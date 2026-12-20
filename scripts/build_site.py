@@ -9,8 +9,8 @@ import subprocess
 import tempfile
 
 BASE_URL = "https://looks-right.github.io/"
-# Alphabetical order by native language name (matches GitHub README)
-LANG_ORDER = ["de", "en", "es", "fr", "it", "pl", "sr", "ru", "uk"]
+# Alphabetical order by ISO 639-1 language code (matches GitHub README)
+LANG_ORDER = ["de", "en", "es", "fr", "it", "pl", "ru", "sr", "uk"]
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
