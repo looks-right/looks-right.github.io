@@ -135,7 +135,7 @@ def render_page(data: dict, all_langs: list[dict]) -> str:
   <link rel="apple-touch-icon" sizes="180x180" href="{prefix}assets/icon-180.png" />
   <meta name="theme-color" content="#FFFFFF" />
 
-  <link rel="stylesheet" href="{prefix}styles.css?v=12" />
+  <link rel="stylesheet" href="{prefix}styles.css?v=13" />
 </head>
 <body data-copied="{esc(data["copied"])}" data-copy-fallback="{esc(data["copy_fallback"])}">
   <a class="skip-link" href="#main">{esc(data["skip"])}</a>
@@ -222,6 +222,7 @@ def render_page(data: dict, all_langs: list[dict]) -> str:
             <p class="starter-hint" data-starter-hint="claude" hidden>{data["starter_hints"]["claude"]}</p>
             <p class="starter-hint" data-starter-hint="chatgpt" hidden>{data["starter_hints"]["chatgpt"]}</p>
             <p class="starter-hint" data-starter-hint="cli" hidden>{data["starter_hints"]["cli"]}</p>
+            <p class="starter-hint starter-hint-live" id="starter-hint-live" hidden></p>
             <p class="starter-text" id="starter-msg">{esc(data["starter_text"])}</p>
             <button class="btn-text" type="button" data-copy-target="starter-msg">{esc(data["copy"])}</button>
           </div>
@@ -313,7 +314,7 @@ def render_page(data: dict, all_langs: list[dict]) -> str:
     </div>
   </footer>
 
-  <script src="{prefix}app.js?v=12" defer></script>
+  <script src="{prefix}app.js?v=13" defer></script>
 </body>
 </html>
 """
