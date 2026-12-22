@@ -9,7 +9,7 @@ import subprocess
 import tempfile
 
 BASE_URL = "https://looks-right.github.io/"
-BETA_VERSION = "1.0.2-beta.2"
+BETA_VERSION = "1.0.2-beta.3"
 # Alphabetical order by ISO 639-1 language code (matches GitHub README)
 LANG_ORDER = ["de", "en", "es", "fr", "it", "pl", "ru", "sr", "uk"]
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
