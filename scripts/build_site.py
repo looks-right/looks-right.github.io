@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build all 9 static localized pages for https://looks-right.github.io/ and optionally render localized OG images."""
+"""Build all 9 static localized pages for https://looksright.isby.me/ and optionally render localized OG images."""
 
 import argparse
 import html
@@ -8,7 +8,7 @@ import os
 import subprocess
 import tempfile
 
-BASE_URL = "https://looks-right.github.io/"
+BASE_URL = "https://looksright.isby.me/"
 BETA_VERSION = "1.0.2-beta.3"
 # Alphabetical order by ISO 639-1 language code (matches GitHub README)
 LANG_ORDER = ["de", "en", "es", "fr", "it", "pl", "ru", "sr", "uk"]
